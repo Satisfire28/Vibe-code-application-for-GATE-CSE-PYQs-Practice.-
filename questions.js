@@ -3,6 +3,3977 @@
 window.SUBJECTS = ["Programming & DS", "Algorithms", "Theory of Computation", "Compiler Design", "Operating Systems", "Databases", "Computer Networks", "Computer Organization", "Digital Logic", "Discrete Mathematics", "Engineering Mathematics", "General Aptitude"];
 window.QUESTIONS = [
  {
+  "id": "2025set2-q1",
+  "year": "2025 Set 2",
+  "qno": 1,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Despite his initial hesitation, Rehman's _________ to contribute to the success of the project never wavered.",
+  "exp": "*Resolve* (firm determination) is what \"never wavered\" describes.",
+  "options": [
+   "ambivalence",
+   "satisfaction",
+   "resolve",
+   "revolve"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2025set2-q2",
+  "year": "2025 Set 2",
+  "qno": 2,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Bird : Nest :: Bee : _______",
+  "exp": "A bird lives in a nest, and a bee lives in a hive.",
+  "options": [
+   "Kennel",
+   "Hammock",
+   "Hive",
+   "Lair"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2025set2-q3",
+  "year": "2025 Set 2",
+  "qno": 3,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "If $Pe^x = Qe^{-x}$ for all real values of x, which statement is true?",
+  "exp": "$Pe^{2x} = Q$ for every x. The left side changes with x unless P = 0, and then Q = 0 too.",
+  "options": [
+   "P = Q = 0",
+   "P = Q = 1",
+   "P = 1; Q = −1",
+   "$\\frac PQ = 0$"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2025set2-q5",
+  "year": "2025 Set 2",
+  "qno": 5,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Let $p_1$ and $p_2$ be two arbitrary prime numbers. Which statement is correct for all values of $p_1$ and $p_2$?",
+  "exp": "A product of two primes always has those primes as factors, so it isn't prime. Counter-examples for the others: 2 + 3 = 5, 3 + 5 + 1 = 9, and 3·5 + 1 = 16.",
+  "options": [
+   "$p_1 + p_2$ is not a prime number.",
+   "$p_1p_2$ is not a prime number.",
+   "$p_1 + p_2 + 1$ is a prime number.",
+   "$p_1p_2 + 1$ is a prime number."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2025set2-q6",
+  "year": "2025 Set 2",
+  "qno": 6,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "\"Even if I had known that you were in the hospital, I would not have gone there to see you\", Ramya told Josephine. Based only on this, which inference is logically correct?",
+  "exp": "\"Even if I *had known*\" is a counterfactual, so she didn't actually know. Nothing supports C or D.",
+  "options": [
+   "Ramya knew that Josephine was in the hospital.",
+   "Ramya did not know that Josephine was in the hospital.",
+   "Ramya and Josephine were once close friends; but now, they are not.",
+   "Josephine was in the hospital due to an injury to her leg."
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2025set2-q7",
+  "year": "2025 Set 2",
+  "qno": 7,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "If IMAGE and FIELD are coded as FHBNJ and EMFJG respectively, which is the most appropriate code for BEACH?",
+  "exp": "Shift each letter by +1 and reverse: IMAGE → JNBHF → FHBNJ. BEACH → CFBDI → **IDBFC**.",
+  "options": [
+   "CEADP",
+   "IDBFC",
+   "JGIBC",
+   "IBCEC"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2025set2-q8",
+  "year": "2025 Set 2",
+  "qno": 8,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "Which option fits the data?\n\n| i | 0 | 1 | 2 | 3 |\n|---|---|---|---|---|\n| Input I | 20 | −4 | 10 | 15 |\n| Output X | 20 | 16 | 26 | 41 |\n| Output Y | 20 | −80 | −800 | −12000 |",
+  "exp": "X adds the input: 20 − 4 = 16, + 10 = 26, + 15 = 41. Y multiplies by it: 20 × −4 = −80, × 10 = −800, × 15 = −12000.",
+  "options": [
+   "X(i) = X(i−1) + I(i); Y(i) = Y(i−1)·I(i); i > 0",
+   "X(i) = X(i−1)·I(i); Y(i) = Y(i−1) + I(i); i > 0",
+   "X(i) = X(i−1)·I(i); Y(i) = Y(i−1)·I(i); i > 0",
+   "X(i) = X(i−1) + I(i); Y(i) = Y(i−1)·I(i−1); i > 0"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2025set2-q9",
+  "year": "2025 Set 2",
+  "qno": 9,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "PQRS is a square of side 2 cm and PLMN is a rectangle. Corner L of the rectangle lies on side QR, and side MN passes through corner S of the square. What is the area (in cm²) of rectangle PLMN?",
+  "exp": "Triangle PLS has base PL and its apex S on the opposite side MN, so its area is half the rectangle. Seen from base PS, its height is the side of the square: ½ × 2 × 2 = 2. So the rectangle is **4**.",
+  "options": [
+   "$2\\sqrt2$",
+   "2",
+   "8",
+   "4"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "2025set2-q11",
+  "year": "2025 Set 2",
+  "qno": 11,
+  "subject": "Engineering Mathematics",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "If $A = \\begin{pmatrix}1&2\\\\2&-1\\end{pmatrix}$, which is $A^8$?",
+  "exp": "$A^2 = 5I$, so $A^8 = (5I)^4 = 625I$.",
+  "options": [
+   "$\\begin{pmatrix}25&0\\\\0&25\\end{pmatrix}$",
+   "$\\begin{pmatrix}125&0\\\\0&125\\end{pmatrix}$",
+   "$\\begin{pmatrix}625&0\\\\0&625\\end{pmatrix}$",
+   "$\\begin{pmatrix}3125&0\\\\0&3125\\end{pmatrix}$"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2025set2-q12",
+  "year": "2025 Set 2",
+  "qno": 12,
+  "subject": "Engineering Mathematics",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "The value of $x > 1$ satisfying $\\int_1^x t\\ln t\\,dt = \\frac14$ is",
+  "exp": "$\\int_1^x t\\ln t\\,dt = \\frac{x^2\\ln x}{2} - \\frac{x^2}{4} + \\frac14$. Setting this to ¼ gives $\\ln x = \\frac12$, so $x = \\sqrt e$.",
+  "options": [
+   "$\\sqrt e$",
+   "e",
+   "$e^2$",
+   "e − 1"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2025set2-q13",
+  "year": "2025 Set 2",
+  "qno": 13,
+  "subject": "Programming & DS",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "In a binary tree T every node has either zero or two children, and T has n > 0 nodes. How many nodes have exactly two children?",
+  "exp": "In a full binary tree, leaves = internal + 1. So n = 2I + 1 and $I = \\frac{n-1}{2}$.",
+  "options": [
+   "$\\frac{n-2}{2}$",
+   "$\\frac{n-1}{2}$",
+   "$\\frac n2$",
+   "$\\frac{n+1}{2}$"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2025set2-q14",
+  "year": "2025 Set 2",
+  "qno": 14,
+  "subject": "Engineering Mathematics",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "L, M and N are non-singular 3 × 3 matrices with $L^2 = L^{-1}$, $M = L^8$ and $N = L^2$. What is det(M − N)?",
+  "exp": "$L^3 = I$, so $M = L^8 = L^6L^2 = L^2 = N$. Then M − N = 0, with determinant 0.",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2025set2-q15",
+  "year": "2025 Set 2",
+  "qno": 15,
+  "subject": "Discrete Mathematics",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Let P(x) be an arbitrary predicate over the natural numbers. Which statement is TRUE?",
+  "exp": "That is mathematical induction. The others only reach numbers below or above a fixed point, not all naturals.",
+  "options": [
+   "$(P(0) \\wedge \\forall x[P(x) \\Rightarrow P(x+1)]) \\Rightarrow \\forall x\\,P(x)$",
+   "$(P(0) \\wedge \\forall x[P(x) \\Rightarrow P(x-1)]) \\Rightarrow \\forall x\\,P(x)$",
+   "$(P(1000) \\wedge \\forall x[P(x) \\Rightarrow P(x-1)]) \\Rightarrow \\forall x\\,P(x)$",
+   "$(P(1000) \\wedge \\forall x[P(x) \\Rightarrow P(x+1)]) \\Rightarrow \\forall x\\,P(x)$"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2025set2-q16",
+  "year": "2025 Set 2",
+  "qno": 16,
+  "subject": "Computer Networks",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "(i) ARP maps an IP address to the corresponding hardware (link-layer) address. (ii) A single TCP segment from S to R cannot carry both data from S to R and an acknowledgement for a segment from R to S. Which is CORRECT?",
+  "exp": "(i) is ARP's job. (ii) is false: TCP piggybacks ACKs on data segments.",
+  "options": [
+   "Both (i) and (ii) are TRUE",
+   "(i) is TRUE and (ii) is FALSE",
+   "(i) is FALSE and (ii) is TRUE",
+   "Both (i) and (ii) are FALSE"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2025set2-q17",
+  "year": "2025 Set 2",
+  "qno": 17,
+  "subject": "Computer Networks",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Match: (i) Distance vector routing, (ii) Link state routing with (a) Bellman-Ford, (b) Dijkstra.",
+  "exp": "Distance vector uses Bellman-Ford, and link state runs Dijkstra on the full map.",
+  "options": [
+   "(i)–(a) and (ii)–(b)",
+   "(i)–(a) and (ii)–(a)",
+   "(i)–(b) and (ii)–(a)",
+   "(i)–(b) and (ii)–(b)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2025set2-q18",
+  "year": "2025 Set 2",
+  "qno": 18,
+  "subject": "Computer Networks",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "A machine receives an IPv4 datagram whose protocol field holds the number of protocol X. Which is NOT a possible candidate for X?",
+  "exp": "ICMP, IGMP and OSPF ride directly on IP with their own protocol numbers. RIP runs over UDP (port 520), so the field would say UDP.",
+  "options": [
+   "ICMP",
+   "IGMP",
+   "OSPF",
+   "RIP"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "2025set2-q19",
+  "year": "2025 Set 2",
+  "qno": 19,
+  "subject": "Programming & DS",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "What does this program print?\n```c\n#include <stdio.h>\nvoid stringcopy(char *, char *);\nint main(){\n    char a[30] = \"@#Hello World!\";\n    stringcopy(a, a + 2);\n    printf(\"%s\\n\", a);\n    return 0;\n}\nvoid stringcopy(char *s, char *t) {\n    while(*t)\n        *s++ = *t++;\n}\n```",
+  "exp": "\"Hello World!\" (12 chars) is shifted 2 places left, but the loop stops before copying '\\0'. The old last two chars \"d!\" stay, giving **Hello World!d!**.",
+  "options": [
+   "@#Hello World!",
+   "Hello World!",
+   "ello World!",
+   "Hello World!d!"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "2025set2-q20",
+  "year": "2025 Set 2",
+  "qno": 20,
+  "subject": "Algorithms",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "For an unordered list of N distinct integers, what is the minimum number of comparisons needed to find an integer that is NOT the largest?",
+  "exp": "Compare any two elements: the smaller one can't be the largest.",
+  "options": [
+   "1",
+   "N − 1",
+   "N",
+   "2N − 1"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2025set2-q21",
+  "year": "2025 Set 2",
+  "qno": 21,
+  "subject": "Compiler Design",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Backpatching in intermediate code generation: (I) can be used to generate code for Boolean expressions in one pass; (II) can be used to generate code for flow-of-control statements in one pass. Which is CORRECT?",
+  "exp": "Backpatching leaves jump targets blank and fills them in later, which is exactly how both are done in one pass.",
+  "options": [
+   "Only (I) is correct.",
+   "Only (II) is correct.",
+   "Both (I) and (II) are correct.",
+   "Neither (I) nor (II) is correct."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2025set2-q22",
+  "year": "2025 Set 2",
+  "qno": 22,
+  "subject": "Compiler Design",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Syntax directed translation rules:\n- Rule 1: $R \\to AB$ { B.i = R.i − 1; A.i = B.i; R.i = A.i + 1; }\n- Rule 2: $P \\to CD$ { P.i = C.i + D.i; D.i = C.i + 2; }\n- Rule 3: $Q \\to EF$ { Q.i = E.i + F.i; }\n\nWhich option is CORRECT?",
+  "exp": "- Rule 1: A takes its value from its *right* sibling B, so it is not L-attributed, and it has inherited attributes, so it is not S-attributed.\n- Rule 2: D inherits from its left sibling C, which is fine for L but not S.\n- Rule 3: only synthesized attributes, so it is both.",
+  "options": [
+   "Rule 1 is S- and L-attributed; Rule 2 is S-attributed and not L-attributed; Rule 3 is neither",
+   "Rule 1 is neither; Rule 2 is S- and L-attributed; Rule 3 is S- and L-attributed",
+   "Rule 1 is neither; Rule 2 is not S-attributed and is L-attributed; Rule 3 is S- and L-attributed",
+   "Rule 1 is S-attributed and not L-attributed; Rule 2 is not S-attributed and is L-attributed; Rule 3 is S- and L-attributed"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2025set2-q23",
+  "year": "2025 Set 2",
+  "qno": 23,
+  "subject": "Computer Networks",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "A network uses Ethernet (1500-byte max data field) and IPv4 with no options. A UDP segment carrying 7488 bytes of payload is transmitted. What are the total number of fragments and the size of the last fragment including its IPv4 header?",
+  "exp": "IP payload = 7488 + 8 (UDP header) = 7496. Each fragment carries 1480 bytes (a multiple of 8): 5 × 1480 = 7400, leaving 96. That makes 6 fragments, and the last is 96 + 20 = **116** bytes.",
+  "options": [
+   "5 fragments, 1488 bytes",
+   "6 fragments, 88 bytes",
+   "6 fragments, 108 bytes",
+   "6 fragments, 116 bytes"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "2025set2-q24",
+  "year": "2025 Set 2",
+  "qno": 24,
+  "subject": "Theory of Computation",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Which language is accepted by a deterministic pushdown automaton?",
+  "exp": "A DPDA can simulate a DFA by ignoring its stack. DPDAs can't handle every CFL (e.g. even palindromes).",
+  "options": [
+   "Any regular language.",
+   "Any context-free language.",
+   "Any language accepted by a non-deterministic pushdown automaton.",
+   "Any decidable language."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2025set2-q25",
+  "year": "2025 Set 2",
+  "qno": 25,
+  "subject": "Theory of Computation",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "G1 and G2 are context-free grammars and R is a regular expression. Which question is decidable?",
+  "exp": "Emptiness of a CFG is decidable by checking whether the start symbol can derive a terminal string. The other three are undecidable.",
+  "options": [
+   "Is L(G1) = L(G2)?",
+   "Is L(G1) ∩ L(G2) = ∅?",
+   "Is L(G1) = L(R)?",
+   "Is L(G1) = ∅?"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "2025set2-q26",
+  "year": "2025 Set 2",
+  "qno": 26,
+  "subject": "Operating Systems",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "P1, P2, P3 and P4 arrive at 0, 1, 2 and 8 ms with execution times 10, 13, 6 and 9 ms. Under SRTF (ignore context switches), what is the average turnaround time in ms?",
+  "exp": "P1 0–2, P3 2–8, P1 8–16, P4 16–25, P2 25–38. Turnaround times are 16, 37, 6 and 17, so the average is 76 / 4 = **19**.",
+  "options": [
+   "22",
+   "15",
+   "37",
+   "19"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "2025set2-q27",
+  "year": "2025 Set 2",
+  "qno": 27,
+  "subject": "Databases",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Two joint holders of account A made simultaneous transfers of Rs. 10000 each from A to B. Both read A's balance as Rs. 11000 and both went through. B was credited twice, but A was debited only once and ended at Rs. 1000. Which properties were certainly violated?",
+  "exp": "The two transactions interfered (a lost update), so isolation failed. Rs. 10000 was created from nothing, so consistency failed. Each transaction did complete fully and persist.",
+  "options": [
+   "Atomicity",
+   "Consistency",
+   "Isolation",
+   "Durability"
+  ],
+  "answer": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "2025set2-q28",
+  "year": "2025 Set 2",
+  "qno": 28,
+  "subject": "Computer Organization",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Which of these are part of a processor's Instruction Set Architecture?",
+  "exp": "The ISA is what programmers see: instructions, registers and addressing. Cache and clock speed are implementation details.",
+  "options": [
+   "The size of the cache memory",
+   "The clock frequency of the processor",
+   "The number of cache memory levels",
+   "The total number of registers"
+  ],
+  "answer": [
+   3
+  ]
+ },
+ {
+  "id": "2025set2-q29",
+  "year": "2025 Set 2",
+  "qno": 29,
+  "subject": "Algorithms",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Which statements about BFS and DFS on an undirected simple graph G are TRUE?",
+  "exp": "In an undirected DFS every non-tree edge joins an ancestor and a descendant. BFS levels of adjacent vertices differ by at most 1. Either search finds components. DFS paths can be long, so A is false.",
+  "options": [
+   "A DFS tree of G is a Shortest Path tree of G.",
+   "Every non-tree edge of G with respect to a DFS tree is a forward/back edge.",
+   "If (u, v) is a non-tree edge of G with respect to a BFS tree, then the distances from the source s to u and v in the BFS tree are within ±1 of each other.",
+   "Both BFS and DFS can be used to find the connected components of G."
+  ],
+  "answer": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "2025set2-q30",
+  "year": "2025 Set 2",
+  "qno": 30,
+  "subject": "Theory of Computation",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Match List I to List II: (i) Context free languages, (ii) Recursive languages, (iii) Regular languages; (a) Closed under union, (b) Not closed under complementation, (c) Closed under intersection.",
+  "exp": "CFLs must take (b), since recursive and regular languages are closed under complement. Recursive and regular languages are closed under both union and intersection, so either assignment works.",
+  "options": [
+   "(i)–(a), (ii)–(b), (iii)–(c)",
+   "(i)–(b), (ii)–(a), (iii)–(c)",
+   "(i)–(b), (ii)–(c), (iii)–(a)",
+   "(i)–(a), (ii)–(c), (iii)–(b)"
+  ],
+  "answer": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "2025set2-q32",
+  "year": "2025 Set 2",
+  "qno": 32,
+  "subject": "Computer Organization",
+  "type": "NAT",
+  "marks": 1,
+  "q": "Two signed 2's complement numbers are multiplied with Booth's algorithm: M = 1100 1101 1110 1101 and Q = 1010 0100 1010 1010. The total number of addition and subtraction operations performed is ______.",
+  "exp": "Booth adds or subtracts whenever adjacent bits of Q (with an extra 0 appended on the right) differ. Q0 = 1010 0100 1010 1010 0 has **13** such changes.",
+  "answer": [
+   13,
+   13
+  ]
+ },
+ {
+  "id": "2025set2-q33",
+  "year": "2025 Set 2",
+  "qno": 33,
+  "subject": "Programming & DS",
+  "type": "NAT",
+  "marks": 1,
+  "q": "```c\nint x=126,y=105;\ndo {\n    if(x>y) x=x-y;\n    else y=y-x;\n} while(x!=y);\nprintf(\"%d\",x);\n```\nThe output is ______.",
+  "exp": "This is the subtraction form of Euclid's algorithm: gcd(126, 105) = **21**.",
+  "answer": [
+   21,
+   21
+  ]
+ },
+ {
+  "id": "2025set2-q34",
+  "year": "2025 Set 2",
+  "qno": 34,
+  "subject": "Digital Logic",
+  "type": "NAT",
+  "marks": 1,
+  "q": "In a 4-bit ripple counter, the waveform at the last flip-flop has a period of 64 µs. The frequency of the ripple counter (clock) in kHz is ______.",
+  "exp": "Each stage halves the frequency, so the last stage's period is 16 × the clock period. The clock period is 4 µs, which is **250 kHz**.",
+  "answer": [
+   250,
+   250
+  ]
+ },
+ {
+  "id": "2025set2-q35",
+  "year": "2025 Set 2",
+  "qno": 35,
+  "subject": "Programming & DS",
+  "type": "NAT",
+  "marks": 1,
+  "q": "The values 10, −4, 15, 30, 20, 5, 60, 19 are inserted in that order into an empty binary search tree T. The number of edges on the path from the node containing 19 to the root is ______.",
+  "exp": "The path is 10 → 15 → 30 → 20 → 19: **4** edges.",
+  "answer": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "2025set2-q36",
+  "year": "2025 Set 2",
+  "qno": 36,
+  "subject": "Computer Networks",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "Stop-and-Wait sends 3000-bit frames on a 2000 bps channel with 100 ms propagation delay (negligible processing and ACK size). What is the channel utilization in percent?",
+  "exp": "Transmission time is 1.5 s. Utilization = 1.5 / (1.5 + 2 × 0.1) = **88.23%**.",
+  "options": [
+   "88.23",
+   "93.75",
+   "85.44",
+   "66.67"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2025set2-q37",
+  "year": "2025 Set 2",
+  "qno": 37,
+  "subject": "Algorithms",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "G is an edge-weighted undirected graph with positive weights, and a positive constant α is added to every edge. Which is TRUE about MSTs and shortest paths before and after?",
+  "exp": "Every spanning tree has V − 1 edges, so all grow by the same amount. Paths with more edges grow more, so a shortest path can change.",
+  "options": [
+   "Every MST remains an MST, and every SP remains an SP.",
+   "MSTs need not remain MSTs, and every SP remains an SP.",
+   "Every MST remains an MST, and SPs need not remain SPs.",
+   "MSTs need not remain MSTs, and SPs need not remain SPs."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2025set2-q38",
+  "year": "2025 Set 2",
+  "qno": 38,
+  "subject": "Programming & DS",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "A meld combines two instances of a data structure into one. What are the worst-case meld times for size-n instances of: P, an unsorted doubly linked list with head and tail pointers; Q, an array min-heap; R, a binary search tree?",
+  "exp": "- Lists: link tail to head, Θ(1).\n- Heaps: concatenate the arrays and run build-heap, Θ(n).\n- BSTs: merge the two inorder lists and build a balanced tree, Θ(n).",
+  "options": [
+   "P: Θ(1), Q: Θ(n), R: Θ(n)",
+   "P: Θ(1), Q: Θ(n log n), R: Θ(n)",
+   "P: Θ(n), Q: Θ(n log n), R: Θ($n^2$)",
+   "P: Θ(1), Q: Θ(n), R: Θ(n log n)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2025set2-q39",
+  "year": "2025 Set 2",
+  "qno": 39,
+  "subject": "Computer Organization",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "A direct-mapped cache uses 4 tag bits and 12 index bits, with 1-byte blocks (byte addressable, nothing else stored). What are the sizes of main memory and the cache?",
+  "exp": "The address is 4 + 12 + 0 = 16 bits, so memory is $2^{16}$ = 64 KB. The cache has $2^{12}$ one-byte lines = 4 KB.",
+  "options": [
+   "64 KB and 4 KB",
+   "128 KB and 16 KB",
+   "64 KB and 8 KB",
+   "128 KB and 6 KB"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2025set2-q40",
+  "year": "2025 Set 2",
+  "qno": 40,
+  "subject": "Compiler Design",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "Grammar G: $S \\to Aa \\mid bAc \\mid dc \\mid bda$, $A \\to d$. Which statement is TRUE?",
+  "exp": "After reading d from the start, SLR has a conflict: reduce $A \\to d$ (FOLLOW(A) = {a, c}) or shift for $S \\to d\\bullet c$.\nAfter reading \"bd\", it must choose between reducing $A \\to d$ and shifting a for $bda$.\nLR(1) lookaheads separate these cases (a after the first, c after \"b\"), and merging states adds no conflict. So G is LALR(1) but not SLR(1).",
+  "options": [
+   "G is neither LALR(1) nor SLR(1)",
+   "G is CLR(1), not LALR(1)",
+   "G is LALR(1), not SLR(1)",
+   "G is LALR(1), also SLR(1)"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2025set2-q41",
+  "year": "2025 Set 2",
+  "qno": 41,
+  "subject": "Algorithms",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "An array of n distinct elements is bitonic if it increases up to some index i and decreases after it. What is the best worst-case bound on comparisons to search for an element in a bitonic array?",
+  "exp": "Binary search for the peak, then binary search each sorted half: a few log n searches, which is Θ(log n).",
+  "options": [
+   "Θ(n)",
+   "Θ(1)",
+   "Θ($\\log^2 n$)",
+   "Θ(log n)"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "2025set2-q42",
+  "year": "2025 Set 2",
+  "qno": 42,
+  "subject": "Discrete Mathematics",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "F is the set of all functions from {1, …, n} to {0, 1}. Define f ≼ g iff f(x) ≤ g(x) for every x. Which statements are TRUE?",
+  "exp": "Each function is a bit-vector (a subset), and ≼ is subset inclusion. That is a partial order, and the Boolean lattice has meet = AND and join = OR. It isn't symmetric.",
+  "options": [
+   "≼ is a symmetric relation",
+   "(F, ≼) is a partial order",
+   "(F, ≼) is a lattice",
+   "≼ is an equivalence relation"
+  ],
+  "answer": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "2025set2-q44",
+  "year": "2025 Set 2",
+  "qno": 44,
+  "subject": "Engineering Mathematics",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "PX = Q with P ∈ ℝ³ˣ³ has an LU decomposition P = LU, where L is unit lower triangular and U is upper triangular. Which statements are TRUE?",
+  "exp": "det P = det L · det U = product of U's diagonal, so B and C follow. A is the standard forward and back substitution. Triangular matrices aren't symmetric in general.",
+  "options": [
+   "The system PX = Q can be solved by first solving LY = Q and then UX = Y.",
+   "If P is invertible, then both L and U are invertible.",
+   "If P is singular, then at least one of the diagonal elements of U is zero.",
+   "If P is symmetric, then both L and U are symmetric."
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "2025set2-q45",
+  "year": "2025 Set 2",
+  "qno": 45,
+  "subject": "Programming & DS",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "A stack holds records with distinct positive keys. We want an O(1) MIN operation that returns a pointer to the smallest-key record without deleting it and without slowing the standard stack operations. Which approaches work?",
+  "exp": "With A, each push stores min(new, below-min) in O(1), and a pop restores the old min for free. A single pointer (B) is lost when the min is popped. A sorted array or a heap makes push or pop cost more than O(1).",
+  "options": [
+   "Keep with every record in the stack, a pointer to the record with the smallest key below it.",
+   "Keep a pointer to the record with the smallest key in the stack.",
+   "Keep an auxiliary array in which the key values of the records in the stack are maintained in sorted order.",
+   "Keep a Min-Heap in which the key values of the records in the stack are maintained."
+  ],
+  "answer": [
+   0
+  ]
+ },
+ {
+  "id": "2025set2-q46",
+  "year": "2025 Set 2",
+  "qno": 46,
+  "subject": "Databases",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "R1(A, B, C, D, E) with {D → E, EA → B, EB → C}; R2(A, B, C, D) with {A → D, A → B, C → A}. Which statements are TRUE?",
+  "exp": "- R1: the key is AD. D → E has a non-key left side and non-prime E, so R1 is not in 3NF.\n- R2: the key is C. A → D (and A → B) has a non-key left side and non-prime right side, so R2 is not in 3NF.",
+  "options": [
+   "R1 is in 3NF",
+   "R2 is in 3NF",
+   "R1 is NOT in 3NF",
+   "R2 is NOT in 3NF"
+  ],
+  "answer": [
+   2,
+   3
+  ]
+ },
+ {
+  "id": "2025set2-q47",
+  "year": "2025 Set 2",
+  "qno": 47,
+  "subject": "Operating Systems",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "A demand paging system with three frames gets the reference string 1 2 3 4 5 4 1 6 4 5 1 3 2. The frames after each reference are:\n\n| Ref | 1* | 2* | 3* | 4* | 5* | 4 | 1 | 6* | 4 | 5 | 1* | 3* | 2* |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| F1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 6 | 6 | 6 | 6 | 6 | 2 |\n| F2 | - | 2 | 2 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 1 | 1 | 1 |\n| F3 | - | - | 3 | 3 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 3 | 3 |\n\n(* marks references that cause a fault or replacement.) Which page replacement policies could be in use?",
+  "exp": "When 4 arrives, LRU would evict 1 (the oldest use), but 2 was evicted. That is the page used farthest in the future. Each later eviction (3, then 1, …) also matches Optimal.",
+  "options": [
+   "Least Recently Used",
+   "Least Frequently Used",
+   "Most Frequently Used",
+   "Optimal"
+  ],
+  "answer": [
+   3
+  ]
+ },
+ {
+  "id": "2025set2-q48",
+  "year": "2025 Set 2",
+  "qno": 48,
+  "subject": "Operating Systems",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "P = {P1, P2, P3, P4}, and R1–R4 are single-instance resources.\n- Assignment edges: R1 → P1, R2 → P2, R3 → P3, R4 → P4.\n- Request edges: P1 → R2, P2 → R3, P3 → R1, P2 → R4, P4 → R2.\n\nWhich statements are CORRECT?",
+  "exp": "There are two cycles: P1 → P2 → P3 → P1 (via R2, R3, R1) and P2 → P4 → P2 (via R4, R2). P2 is in both, so aborting it breaks both. Aborting P1 and P4 also breaks both, while P1 or P3 alone leaves the P2–P4 cycle.",
+  "options": [
+   "Aborting P1 makes the system deadlock free.",
+   "Aborting P3 makes the system deadlock free.",
+   "Aborting P2 makes the system deadlock free.",
+   "Aborting P1 and P4 makes the system deadlock free."
+  ],
+  "answer": [
+   2,
+   3
+  ]
+ },
+ {
+  "id": "2025set2-q49",
+  "year": "2025 Set 2",
+  "qno": 49,
+  "subject": "Computer Organization",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "Registers hold IEEE 754 single-precision values: RX = 0xC1100000, RY = 0x40C00000, RZ = 0x41400000 (X, Y, Z). Which options are CORRECT?",
+  "exp": "X = −1.125 × 2³ = −9, Y = 1.5 × 2² = 6 and Z = 1.5 × 2³ = 12. Then 4(−3) + 12 = 0, 12 − 12 = 0 and −36 + 36 = 0, but X + Y + Z = 9.",
+  "options": [
+   "4(X + Y) + Z = 0",
+   "2Y − Z = 0",
+   "4X + 3Z = 0",
+   "X + Y + Z = 0"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "2025set2-q50",
+  "year": "2025 Set 2",
+  "qno": 50,
+  "subject": "Digital Logic",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "Which Boolean equations are CORRECT?",
+  "exp": "- B is the consensus theorem.\n- C: expanding gives $AB + \\bar AC + BC$, which is B.\n- D checks out on a truth table.\n- A fails: the left side includes $A\\bar BC$, but the right side gives 0 there.",
+  "options": [
+   "$\\bar ABC + A\\bar B\\bar C + \\bar A\\bar B\\bar C + A\\bar BC + ABC = BC + \\bar B\\bar C + \\bar A\\bar B$",
+   "$AB + \\bar AC + BC = AB + \\bar AC$",
+   "$(A + C)(\\bar A + B) = AB + \\bar AC$",
+   "$\\overline{(A + \\bar B + \\bar D)(C + D)(\\bar A + C + D)(A + B + \\bar D)} = \\bar AD + \\bar C\\bar D$"
+  ],
+  "answer": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "2025set2-q51",
+  "year": "2025 Set 2",
+  "qno": 51,
+  "subject": "Compiler Design",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "$G_1$: $S \\to \\textbf{if } E \\textbf{ then } S \\mid \\textbf{if } E \\textbf{ then } S \\textbf{ else } S \\mid a$, $E \\to b$\n$G_2$: $S \\to \\textbf{if } E \\textbf{ then } S \\mid M$, $M \\to \\textbf{if } E \\textbf{ then } M \\textbf{ else } S \\mid c$, $E \\to b$\nWhich options are CORRECT?",
+  "exp": "Both have two productions starting with \"if\", so neither is LL(1). Both still have the dangling-else ambiguity: in $G_2$, \"if b then if b then c else c\" has two parse trees.",
+  "options": [
+   "$G_1$ is not LL(1) and $G_2$ is LL(1).",
+   "$G_1$ is LL(1) and $G_2$ is not LL(1).",
+   "$G_1$ and $G_2$ are not LL(1).",
+   "$G_1$ and $G_2$ are ambiguous."
+  ],
+  "answer": [
+   2,
+   3
+  ]
+ },
+ {
+  "id": "2025set2-q52",
+  "year": "2025 Set 2",
+  "qno": 52,
+  "subject": "Theory of Computation",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "Σ = {a, b, c}, and $\\#_\\alpha(x)$ counts occurrences of α in x. Which define regular languages?",
+  "exp": "- A is $a^*b^*$, which is regular.\n- C needs only a 7 × 9 product DFA.\n- B: with no c's, m − n = 0, so it is $\\{a^nb^n\\}$, which is not regular.\n- D needs equal counts of a and b, which is not regular.",
+  "options": [
+   "$\\{a^mb^n \\mid m, n \\ge 0\\}$",
+   "$\\{a,b\\}^* \\cap \\{a^mb^nc^{m-n} \\mid m \\ge n \\ge 0\\}$",
+   "$\\{w \\in \\{a,b\\}^* \\mid \\#_a(w) \\equiv 2 \\pmod 7,\\ \\#_b(w) \\equiv 3 \\pmod 9\\}$",
+   "$\\{w \\in \\{a,b\\}^* \\mid \\#_a(w) \\equiv 2 \\pmod 7,\\ \\#_a(w) = \\#_b(w)\\}$"
+  ],
+  "answer": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "2025set2-q53",
+  "year": "2025 Set 2",
+  "qno": 53,
+  "subject": "Databases",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "Transactions T1 and T2 access data items X and Y. Which of these schedules are conflict serializable?",
+  "exp": "In B every conflict goes T2 before T1, so there is no cycle. A and C have R1(X) before W2(X) (T1 → T2) and W2(X) before the second R1(X) (T2 → T1): a cycle. D has W1(Y) before W2(Y) (T1 → T2) and W2(X) before R1(X) (T2 → T1).",
+  "options": [
+   "R1(X), W2(X), W1(Y), W2(Y), R1(X), W1(X), COMMIT(T2), COMMIT(T1)",
+   "W2(X), R1(X), W2(Y), W1(Y), R1(X), COMMIT(T2), W1(X), COMMIT(T1)",
+   "R1(X), W1(Y), W2(X), W2(Y), R1(X), W1(X), COMMIT(T1), COMMIT(T2)",
+   "W2(X), R1(X), W1(Y), W2(Y), R1(X), COMMIT(T2), W1(X), COMMIT(T1)"
+  ],
+  "answer": [
+   1
+  ]
+ },
+ {
+  "id": "2025set2-q54",
+  "year": "2025 Set 2",
+  "qno": 54,
+  "subject": "Databases",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "Students(rollno, name, age, cgpa), Courses(courseno, cname, credits) and Enrolled(rollno, courseno, grade). Which SQL queries retrieve the names of students enrolled in course 1470?\n(A) `SELECT S.name FROM Students S WHERE EXISTS (SELECT * FROM Enrolled E WHERE E.courseno = 1470 AND E.rollno = S.rollno);`\n(B) `SELECT S.name FROM Students S WHERE SIZEOF (SELECT * FROM Enrolled E WHERE E.courseno = 1470 AND E.rollno = S.rollno) > 0;`\n(C) `SELECT S.name FROM Students S WHERE 0 < (SELECT COUNT(*) FROM Enrolled E WHERE E.courseno = 1470 AND E.rollno = S.rollno);`\n(D) `SELECT S.name FROM Students S NATURAL JOIN Enrolled E WHERE E.courseno = 1470;`",
+  "exp": "EXISTS, COUNT(*) > 0 and a natural join on rollno all work. SIZEOF isn't an SQL function.",
+  "options": [
+   "Query (A)",
+   "Query (B)",
+   "Query (C)",
+   "Query (D)"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "2025set2-q55",
+  "year": "2025 Set 2",
+  "qno": 55,
+  "subject": "Computer Organization",
+  "type": "NAT",
+  "marks": 2,
+  "q": "A system has L1 and L2 caches plus main memory. L1 access time is 1 ns with a 90% hit rate. L2 has an 80% hit rate and a 10 ns miss penalty for moving data from L2 to L1. The miss penalty from main memory to L2 is 100 ns. The average memory access time in ns is ______ (one decimal place).",
+  "exp": "AMAT = 1 + 0.1 × (10 + 0.2 × 100) = 1 + 0.1 × 30 = **4.0 ns**.",
+  "answer": [
+   4.0,
+   4.0
+  ]
+ },
+ {
+  "id": "2025set2-q56",
+  "year": "2025 Set 2",
+  "qno": 56,
+  "subject": "Computer Organization",
+  "type": "NAT",
+  "marks": 2,
+  "q": "A 5-stage pipeline has stage delays of 180, 250, 150, 170 and 250 ns, and each inter-stage latch adds 10 ns. With no stalls, the time to process 1000 instructions in microseconds is ______ (two decimal places).",
+  "exp": "The cycle is 250 + 10 = 260 ns. Time = (5 + 999) × 260 ns = 261,040 ns = **261.04 µs**.",
+  "answer": [
+   260.2,
+   261.2
+  ]
+ },
+ {
+  "id": "2025set2-q57",
+  "year": "2025 Set 2",
+  "qno": 57,
+  "subject": "Databases",
+  "type": "NAT",
+  "marks": 2,
+  "q": "A B+ tree node holds at most four keys. A root-to-leaf path is A = (49, 77, 83, -), B = (7, 19, 33, 44), C = (20*, 22*, 25*, 26*), where * marks data entries in a leaf. A pointer between keys k1 and k2 leads to keys in [k1, k2), and a new leaf's smallest key is copied up into its parent.\nA record with key 23 is inserted. The smallest key value in the parent of the leaf that contains 25* is ______.",
+  "exp": "- Leaf C overflows (20, 22, 23, 25, 26) and splits into (20, 22) and (23, 25, 26). 23 is copied up.\n- B becomes 7, 19, 23, 33, 44 and splits too: 23 moves up to A, leaving (7, 19) and (33, 44).\n- The leaf (23, 25, 26) is the first child of (33, 44), so the answer is **33**.",
+  "answer": [
+   33,
+   33
+  ]
+ },
+ {
+  "id": "2025set2-q58",
+  "year": "2025 Set 2",
+  "qno": 58,
+  "subject": "Operating Systems",
+  "type": "NAT",
+  "marks": 2,
+  "q": "A system has a $2^{32}$-byte logical address space and two-level paging with 4096-byte pages. A logical address is split into a b-bit outer-table index, an inner-table offset and a page offset. Each inner page table entry is 8 bytes, and all pages are the same size. The value of b is ______.",
+  "exp": "The page offset is 12 bits. One inner-table page holds 4096 / 8 = 512 entries, which is 9 bits. b = 32 − 12 − 9 = **11**.",
+  "answer": [
+   11,
+   11
+  ]
+ },
+ {
+  "id": "2025set2-q60",
+  "year": "2025 Set 2",
+  "qno": 60,
+  "subject": "Theory of Computation",
+  "type": "NAT",
+  "marks": 2,
+  "q": "Σ = {1, 2, 3, 4}, and prod(x) is the product of the symbols of x modulo 7 (prod(ε) = 1). For L = {x | prod(x) = 2}, the number of states in a minimum DFA for L is ______.",
+  "exp": "Track the product mod 7. It can never be 0 (no symbol is a multiple of 7), and 3 generates every non-zero residue, so all 6 states 1–6 are reachable. Multiplying by a non-zero residue is a bijection, so no two states are equivalent: **6**.",
+  "answer": [
+   6,
+   6
+  ]
+ },
+ {
+  "id": "2025set2-q61",
+  "year": "2025 Set 2",
+  "qno": 61,
+  "subject": "Computer Organization",
+  "type": "NAT",
+  "marks": 2,
+  "q": "An application executes 6.4 × 10⁸ instructions in 6.3 seconds:\n\n| Type | CPI | Count |\n|---|---|---|\n| Branch | 2 | 2.25 × 10⁸ |\n| Load | 5 | 1.20 × 10⁸ |\n| Store | 4 | 1.65 × 10⁸ |\n| Arithmetic | 3 | 1.30 × 10⁸ |\n\nThe clock cycle duration in nanoseconds is ______ (one decimal place).",
+  "exp": "Cycles = (4.5 + 6.0 + 6.6 + 3.9) × 10⁸ = 2.1 × 10⁹. Cycle time = 6.3 s / 2.1 × 10⁹ = **3.0 ns**.",
+  "answer": [
+   3.0,
+   3.0
+  ]
+ },
+ {
+  "id": "2025set2-q62",
+  "year": "2025 Set 2",
+  "qno": 62,
+  "subject": "Programming & DS",
+  "type": "NAT",
+  "marks": 2,
+  "q": "```c\n#include <stdio.h>\nint main(){\n    int a;\n    int arr[5] = {30,50,10};\n    int *ptr;\n    ptr = &arr[0] + 1;\n    a = *ptr;\n    (*ptr)++;\n    ptr++;\n    printf(\"%d\", a + (*ptr) + arr[1]);\n    return 0;\n}\n```\nThe output is ______.",
+  "exp": "ptr starts at arr[1], so a = 50. Then arr[1] becomes 51 and ptr moves to arr[2] = 10. Total 50 + 10 + 51 = **111**.",
+  "answer": [
+   111,
+   111
+  ]
+ },
+ {
+  "id": "2025set2-q63",
+  "year": "2025 Set 2",
+  "qno": 63,
+  "subject": "Programming & DS",
+  "type": "NAT",
+  "marks": 2,
+  "q": "```c\n#include <stdio.h>\nint g(int n) {\n    return (n+10);\n}\nint f(int n) {\n    return g(n*2);\n}\nint main() {\n    int sum, n;\n    sum=0;\n    for (n=1; n<3; n++)\n        sum += g(f(n));\n    printf (\"%d\", sum);\n    return 0;\n}\n```\nThe output is ______.",
+  "exp": "n = 1: f = 12, g = 22. n = 2: f = 14, g = 24. Sum = **46**.",
+  "answer": [
+   46,
+   46
+  ]
+ },
+ {
+  "id": "2025set2-q64",
+  "year": "2025 Set 2",
+  "qno": 64,
+  "subject": "Discrete Mathematics",
+  "type": "NAT",
+  "marks": 2,
+  "q": "A quadratic $(x - \\alpha)(x - \\beta)$ over the complex numbers is *square invariant* if $(x - \\alpha)(x - \\beta) = (x - \\alpha^2)(x - \\beta^2)$. One square-invariant quadratic is chosen at random. The probability that its roots are equal is ______ (one decimal place).",
+  "exp": "The root set must equal its set of squares.\n- Each root fixed ($\\alpha^2 = \\alpha$): roots from {0, 1}, giving (0,0), (1,1) and (0,1).\n- Roots swapped ($\\alpha^2 = \\beta$, $\\beta^2 = \\alpha$): $\\alpha^3 = 1$ with $\\alpha \\ne 1$, giving $(\\omega, \\omega^2)$.\n\nThat is 4 polynomials, 2 of them with equal roots: **0.5**.",
+  "answer": [
+   0.5,
+   0.5
+  ]
+ },
+ {
+  "id": "2025set2-q65",
+  "year": "2025 Set 2",
+  "qno": 65,
+  "subject": "Engineering Mathematics",
+  "type": "NAT",
+  "marks": 2,
+  "q": "The interval (0, 1) is split at a uniformly random point into two subintervals. The expected length of the subinterval containing 0.4 is ______ (two decimal places).",
+  "exp": "If the cut U < 0.4, the piece is (U, 1) with length 1 − U; otherwise it is (0, U). $E = \\int_0^{0.4}(1-u)\\,du + \\int_{0.4}^1 u\\,du = 0.32 + 0.42 = 0.74$.",
+  "answer": [
+   0.7,
+   0.8
+  ]
+ },
+ {
+  "id": "2025set1-q1",
+  "year": "2025 Set 1",
+  "qno": 1,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Ravi had ______ younger brother who taught at ______ university. He was widely regarded as ______ honorable man. Select the correct sequence of articles.",
+  "exp": "*University* starts with a \"yoo\" sound, so it takes *a*. *Honorable* has a silent h, so it takes *an*: a; a; an.",
+  "options": [
+   "a; a; an",
+   "the; an; a",
+   "a; an; a",
+   "an; an; a"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2025set1-q2",
+  "year": "2025 Set 1",
+  "qno": 2,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "The CEO's decision to downsize the workforce was considered *myopic* because it sacrificed long-term stability to accommodate short-term gains. Which word can replace \"myopic\" without changing the meaning?",
+  "exp": "*Myopic* literally means short-sighted, and here it means lacking foresight.",
+  "options": [
+   "visionary",
+   "shortsighted",
+   "progressive",
+   "innovative"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2025set1-q3",
+  "year": "2025 Set 1",
+  "qno": 3,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "A class average was calculated as 30.8. One student's marks were entered as 24 instead of 42. After correcting, the average becomes 31.4. How many students does the class have?",
+  "exp": "The total rose by 18 and the average by 0.6, so n = 18 / 0.6 = **30**.",
+  "options": [
+   "25",
+   "28",
+   "30",
+   "32"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2025set1-q4",
+  "year": "2025 Set 1",
+  "qno": 4,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Relationships: P is the brother of Q. S is the daughter of Q. T is the sister of S. R is the mother of Q.\nStatements: (1) R is the grandmother of S. (2) P is the uncle of S and T. (3) R has only one son. (4) Q has only one daughter.\nWhich option is correct?",
+  "exp": "R is Q's mother, so she is S's grandmother. P is Q's brother, so he is the uncle of Q's daughters S and T. Q's gender is unknown, so (3) can't be confirmed, and (4) is false because S and T are both daughters.",
+  "options": [
+   "Both (1) and (2) are true.",
+   "Both (1) and (3) are true.",
+   "Only (3) is true.",
+   "Only (4) is true."
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2025set1-q6",
+  "year": "2025 Set 1",
+  "qno": 6,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "\"I put the brown paper in my pocket along with the chalks, and possibly other things. I suppose every one must have reflected how primeval and how poetical are the things that one carries in one's pocket: the pocket-knife, for instance the type of all human tools, the infant of the sword. Once I planned to write a book of poems entirely about the things in my pocket. But I found it would be too long: and the age of the great epics is past.\" (G.K. Chesterton, \"A Piece of Chalk\")\n\nBased only on this passage, which statement is true?",
+  "exp": "The passage calls the pocket-knife \"the infant of the sword\" directly. *Reflected* means thought about, not a mirror.",
+  "options": [
+   "The author of the passage carries a mirror in his pocket to reflect upon things.",
+   "The author of the passage had decided to write a poem on epics.",
+   "The pocket-knife is described as the infant of the sword.",
+   "Epics are described as too inconvenient to write."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2025set1-q7",
+  "year": "2025 Set 1",
+  "qno": 7,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "Triangle PQR has lines QR and ST parallel, with S on PQ and T on PR. The distance between ST and QR is half the distance from P to QR. What is the ratio of the area of triangle PST to the area of trapezium SQRT?",
+  "exp": "ST is halfway between P and QR, so triangle PST is similar to PQR with ratio 1/2 and area 1/4. The trapezium is the remaining 3/4, so the ratio is $\\frac{1/4}{3/4} = \\frac13$.",
+  "options": [
+   "$\\frac13$",
+   "$\\frac14$",
+   "$\\frac25$",
+   "$\\frac12$"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2025set1-q8",
+  "year": "2025 Set 1",
+  "qno": 8,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "A fair six-faced die is rolled thrice. What is the probability of rolling '6' exactly once?",
+  "exp": "$3 \\times \\frac16 \\times \\left(\\frac56\\right)^2 = \\frac{75}{216}$.",
+  "options": [
+   "$\\frac{75}{216}$",
+   "$\\frac16$",
+   "$\\frac{1}{18}$",
+   "$\\frac{25}{216}$"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2025set1-q10",
+  "year": "2025 Set 1",
+  "qno": 10,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "A shop has 4 distinct flavors of ice-cream. One can buy any number of scoops of any flavor, and order doesn't matter. In how many ways can one buy 3 scoops?",
+  "exp": "This is choosing 3 with repetition from 4 kinds: $\\binom{4+3-1}{3} = \\binom63 = 20$.",
+  "options": [
+   "4",
+   "20",
+   "24",
+   "48"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2025set1-q11",
+  "year": "2025 Set 1",
+  "qno": 11,
+  "subject": "Computer Organization",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "A program runs on a non-pipelined processor when an external device raises an interrupt. Steps: (i) the processor saves the program counter, (ii) the PC is loaded with the ISR start address, (iii) the processor finishes the present instruction. Which is the CORRECT sequence?",
+  "exp": "Finish the current instruction, save the PC, then jump to the ISR.",
+  "options": [
+   "(iii), (i), (ii)",
+   "(i), (iii), (ii)",
+   "(i), (ii), (iii)",
+   "(iii), (ii), (i)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2025set1-q12",
+  "year": "2025 Set 1",
+  "qno": 12,
+  "subject": "Compiler Design",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Which ONE of the following statements is FALSE regarding the symbol table?",
+  "exp": "Semantic analysis and code generation still need types, scopes and addresses from the symbol table.",
+  "options": [
+   "Symbol table is responsible for keeping track of the scope of variables.",
+   "Symbol table can be implemented using a binary search tree.",
+   "Symbol table is not required after the parsing phase.",
+   "Symbol table is created during the lexical analysis phase."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2025set1-q13",
+  "year": "2025 Set 1",
+  "qno": 13,
+  "subject": "Compiler Design",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Which ONE of the following compiler optimization techniques uses live variable analysis?",
+  "exp": "Register allocation needs to know which variables are live at the same time, so they can't share a register.",
+  "options": [
+   "Run-time function call management",
+   "Register assignment to variables",
+   "Strength reduction",
+   "Constant folding"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2025set1-q14",
+  "year": "2025 Set 1",
+  "qno": 14,
+  "subject": "Operating Systems",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "A demand paging system has 32-bit logical addresses, 20-bit physical addresses and a page size of 2048 bytes (byte addressable). What is the maximum number of entries in the page table?",
+  "exp": "One entry per virtual page: $2^{32}/2^{11} = 2^{21}$.",
+  "options": [
+   "$2^{21}$",
+   "$2^{20}$",
+   "$2^{22}$",
+   "$2^{24}$"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2025set1-q15",
+  "year": "2025 Set 1",
+  "qno": 15,
+  "subject": "Databases",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Schedule: $R_1(X)\\ W_1(Y)\\ R_2(X)\\ R_2(Y)\\ R_3(Y)\\ ABORT(T_1)$. T1 aborts at the end. Which other transaction(s) must be rolled back?",
+  "exp": "T2 and T3 both read Y after T1 wrote it, so both read uncommitted (dirty) data. A cascading rollback undoes both.",
+  "options": [
+   "Only $T_2$",
+   "Only $T_3$",
+   "Both $T_2$ and $T_3$",
+   "Neither $T_2$ nor $T_3$"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2025set1-q16",
+  "year": "2025 Set 1",
+  "qno": 16,
+  "subject": "Computer Networks",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Match the OSI layers with functionalities: (a) Network layer, (b) Transport layer, (c) Datalink layer; (I) Packet routing, (II) Framing and error handling, (III) Host to host communication.",
+  "exp": "The network layer routes packets, the transport layer gives end-to-end host communication, and the data link layer does framing and error handling.",
+  "options": [
+   "(a)-(I), (b)-(II), (c)-(III)",
+   "(a)-(I), (b)-(III), (c)-(II)",
+   "(a)-(II), (b)-(I), (c)-(III)",
+   "(a)-(III), (b)-(II), (c)-(I)"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2025set1-q17",
+  "year": "2025 Set 1",
+  "qno": 17,
+  "subject": "Discrete Mathematics",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "g is a function from A to B, f is a function from B to C, and f(g(·)) maps A to C. If f and f(g(·)) are onto, which statement is TRUE about g?",
+  "exp": "Example: B = {1, 2}, C = {c} and f maps both to c. A g that sends everything to 1 is neither one-to-one nor onto, yet f∘g is onto.",
+  "options": [
+   "g must be an onto (surjective) function.",
+   "g must be a one-to-one (injective) function.",
+   "g must be a bijective function.",
+   "g is not required to be a one-to-one or onto function."
+  ],
+  "answer": 3
+ },
+ {
+  "id": "2025set1-q18",
+  "year": "2025 Set 1",
+  "qno": 18,
+  "subject": "Algorithms",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Let G be an undirected graph with positive edge weights and T a minimum spanning tree of G. For vertices u and v, let $d_1(u, v)$ and $d_2(u, v)$ be the shortest distances in G and in T. Which is CORRECT for all G, T, u and v?",
+  "exp": "T is a subgraph of G, so any path in T is also a path in G. An MST needn't preserve shortest paths, so they can be equal or G can be shorter.",
+  "options": [
+   "$d_1(u,v) = d_2(u,v)$",
+   "$d_1(u,v) \\le d_2(u,v)$",
+   "$d_1(u,v) \\ge d_2(u,v)$",
+   "$d_1(u,v) \\ne d_2(u,v)$"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2025set1-q19",
+  "year": "2025 Set 1",
+  "qno": 19,
+  "subject": "Theory of Computation",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Grammar G: $S \\to aaB \\mid Abb$, $A \\to a \\mid aA$, $B \\to b \\mid bB$. Which language is generated by G?",
+  "exp": "$aaB$ gives $aab^n$ ($n \\ge 1$), and $Abb$ gives $a^nbb$ ($n \\ge 1$).",
+  "options": [
+   "$\\{a^2b^n \\mid n \\ge 1\\} \\cup \\{a^nb^2 \\mid n \\ge 1\\}$",
+   "$\\{a^nb^{2n} \\mid n \\ge 1\\} \\cup \\{a^{2n}b^n \\mid n \\ge 1\\}$",
+   "$\\{a^nb^n \\mid n \\ge 1\\}$",
+   "$\\{a^{2n}b^{2n} \\mid n \\ge 1\\}$"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2025set1-q20",
+  "year": "2025 Set 1",
+  "qno": 20,
+  "subject": "Algorithms",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Consider $T(n) = 2T(n-1) + n2^n$ for $n > 0$, and $T(0) = 1$. Which option is CORRECT?",
+  "exp": "Let $S(n) = T(n)/2^n$. Then $S(n) = S(n-1) + n$, so $S(n) = \\Theta(n^2)$ and $T(n) = \\Theta(n^22^n)$.",
+  "options": [
+   "$T(n) = \\Theta(n^22^n)$",
+   "$T(n) = \\Theta(n2^n)$",
+   "$T(n) = \\Theta((\\log n)^22^n)$",
+   "$T(n) = \\Theta(4^n)$"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2025set1-q22",
+  "year": "2025 Set 1",
+  "qno": 22,
+  "subject": "Computer Networks",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "In TCP's 3-way handshake, let P1, P2 and P3 be the three packets exchanged, in order. Which statements about the TCP header flags are TRUE?",
+  "exp": "P1 is SYN, P2 is SYN + ACK, and P3 is ACK only (SYN = 0).",
+  "options": [
+   "P3: SYN = 1, ACK = 1",
+   "P2: SYN = 1, ACK = 1",
+   "P2: SYN = 0, ACK = 1",
+   "P1: SYN = 1"
+  ],
+  "answer": [
+   1,
+   3
+  ]
+ },
+ {
+  "id": "2025set1-q23",
+  "year": "2025 Set 1",
+  "qno": 23,
+  "subject": "Engineering Mathematics",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Consider the system $x + ky = 1$, $kx + y = -1$ (k a real constant). Which options are CORRECT?",
+  "exp": "The determinant is $1 - k^2$, so every $k \\ne \\pm1$ gives a unique solution.\n- $k = 1$: $x + y = 1$ and $x + y = -1$, so there is no solution.\n- $k = -1$: $x - y = 1$ appears twice, so there are infinitely many solutions.",
+  "options": [
+   "There is exactly one value of k for which the system has no solution.",
+   "There exist an infinite number of values of k for which the system has no solution.",
+   "There exists exactly one value of k for which the system has exactly one solution.",
+   "There exists exactly one value of k for which the system has an infinite number of solutions."
+  ],
+  "answer": [
+   0,
+   3
+  ]
+ },
+ {
+  "id": "2025set1-q24",
+  "year": "2025 Set 1",
+  "qno": 24,
+  "subject": "Digital Logic",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Let X be the 3-variable Boolean function that outputs 1 when at least two inputs are 1 (majority). Which statements are CORRECT (a, b, c, d, e Boolean)?",
+  "exp": "Checking all inputs: B holds (if a = b, both sides are a; otherwise both are c). D holds since X(a, c, c) = c. A fails at a = b = 1 with c = d = e = 0, and C fails similarly.",
+  "options": [
+   "X(a, b, X(c, d, e)) = X(X(a, b, c), d, e)",
+   "X(a, b, X(a, b, c)) = X(a, b, c)",
+   "X(a, b, X(a, c, d)) = (X(a, b, a) AND X(c, d, c))",
+   "X(a, b, c) = X(a, X(a, b, c), X(a, c, c))"
+  ],
+  "answer": [
+   1,
+   3
+  ]
+ },
+ {
+  "id": "2025set1-q25",
+  "year": "2025 Set 1",
+  "qno": 25,
+  "subject": "Digital Logic",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "The number −6 is 1010 in 4-bit 2's complement. Which are CORRECT 2's complement representations of −6?",
+  "exp": "Sign extension copies the sign bit (1) into all the new high bits.",
+  "options": [
+   "1000 1010 in 8-bits",
+   "1111 1010 in 8-bits",
+   "1000 0000 0000 1010 in 16-bits",
+   "1111 1111 1111 1010 in 16-bits"
+  ],
+  "answer": [
+   1,
+   3
+  ]
+ },
+ {
+  "id": "2025set1-q26",
+  "year": "2025 Set 1",
+  "qno": 26,
+  "subject": "Programming & DS",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Which statements are TRUE for any binary search tree with n distinct integers?",
+  "exp": "Even a chain has at most n − 1 edges, and inorder is always sorted. A skewed BST makes search O(n), and BST order isn't heap order.",
+  "options": [
+   "The maximum length of a path from the root node to any other node is (n − 1).",
+   "An inorder traversal will always produce a sorted sequence of elements.",
+   "Finding an element takes $O(\\log_2 n)$ time in the worst case.",
+   "Every BST is also a Min-Heap."
+  ],
+  "answer": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "2025set1-q28",
+  "year": "2025 Set 1",
+  "qno": 28,
+  "subject": "Theory of Computation",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "A regular language L is accepted by an NFA with n states. Which statements are FALSE?",
+  "exp": "The subset construction always gives a DFA with at most $2^n$ states, so D is false. Smaller machines may well exist.",
+  "options": [
+   "L may have an accepting NFA with < n states.",
+   "L may have an accepting DFA with < n states.",
+   "There exists a DFA with $\\le 2^n$ states that accepts L.",
+   "Every DFA that accepts L has $> 2^n$ states."
+  ],
+  "answer": [
+   3
+  ]
+ },
+ {
+  "id": "2025set1-q29",
+  "year": "2025 Set 1",
+  "qno": 29,
+  "subject": "Operating Systems",
+  "type": "NAT",
+  "marks": 1,
+  "q": "In a multiprogramming environment, this C program runs. A process goes into the I/O queue whenever it performs an I/O operation, and there is always a context switch when it requests I/O and when it returns from I/O. The number of times the process enters the ready queue during its lifetime (not counting the initial entry) is ______.\n```c\nint main()\n{\n    int x=0,i=0;\n    scanf(\"%d\",&x);\n    for(i=0; i<20; i++)\n    {\n        x = x+20;\n        printf(\"%d\\n\",x);\n    }\n    return 0;\n}\n```",
+  "exp": "There is 1 scanf plus 20 printf calls, so 21 I/O operations. After each one the process returns to the ready queue: **21**.",
+  "answer": [
+   21,
+   21
+  ]
+ },
+ {
+  "id": "2025set1-q30",
+  "year": "2025 Set 1",
+  "qno": 30,
+  "subject": "Discrete Mathematics",
+  "type": "NAT",
+  "marks": 1,
+  "q": "Consider strings over {a, b, c}. The number of strings of length 5 that contain at least one occurrence of two equal consecutive symbols (\"aa\", \"bb\" or \"cc\") is ______.",
+  "exp": "There are $3^5 = 243$ strings in total. Those with no equal neighbours number $3 \\times 2^4 = 48$. So $243 - 48 = 195$.",
+  "answer": [
+   195,
+   195
+  ]
+ },
+ {
+  "id": "2025set1-q31",
+  "year": "2025 Set 1",
+  "qno": 31,
+  "subject": "Engineering Mathematics",
+  "type": "NAT",
+  "marks": 1,
+  "q": "Let $f(x) = ax + b$ for $x < 1$ and $f(x) = x^3 + x^2 + 1$ for $x \\ge 1$. If f is differentiable everywhere, the value of b must be ______ (one decimal place).",
+  "exp": "Matching slopes at 1: $a = 3 + 2 = 5$. Continuity: $a + b = 3$, so $b = -2$.",
+  "answer": [
+   -2.1,
+   -1.9
+  ]
+ },
+ {
+  "id": "2025set1-q32",
+  "year": "2025 Set 1",
+  "qno": 32,
+  "subject": "Engineering Mathematics",
+  "type": "NAT",
+  "marks": 1,
+  "q": "A box contains 4 regular coins and 1 fake coin. A regular coin gives heads with probability 0.5; the fake coin always gives heads. You pick a coin at random, toss it twice and get two heads. The probability that the coin is the fake one is ______ (two decimal places).",
+  "exp": "$P = \\frac{0.2 \\times 1}{0.2 \\times 1 + 0.8 \\times 0.25} = \\frac{0.2}{0.4} = 0.5$.",
+  "answer": [
+   0.49,
+   0.51
+  ]
+ },
+ {
+  "id": "2025set1-q33",
+  "year": "2025 Set 1",
+  "qno": 33,
+  "subject": "Algorithms",
+  "type": "NAT",
+  "marks": 1,
+  "q": "The pseudocode of fun() is:\n```\nfun(int A[0,...,n-1]){\n  for i=0 to n-2\n    for j=0 to n-i-2\n      if (A[j]>A[j+1])\n        then swap A[j] and A[j+1]\n}\n```\nA[0..29] stores 30 distinct integers in descending order. The number of swaps performed by fun(A) is ______.",
+  "exp": "This is bubble sort. A reversed array has every pair inverted: $\\binom{30}{2} = 435$ swaps.",
+  "answer": [
+   435,
+   435
+  ]
+ },
+ {
+  "id": "2025set1-q34",
+  "year": "2025 Set 1",
+  "qno": 34,
+  "subject": "Programming & DS",
+  "type": "NAT",
+  "marks": 1,
+  "q": "```c\n#include <stdio.h>\nvoid foo(int *p, int x){\n    *p=x;\n}\nint main(){\n    int *z;\n    int a = 20, b = 25;\n    z = &a;\n    foo(z,b);\n    printf(\"%d\",a);\n    return 0;\n}\n```\nThe output of the given C program is ______.",
+  "exp": "z points to a, and foo writes b's value (25) through that pointer.",
+  "answer": [
+   25,
+   25
+  ]
+ },
+ {
+  "id": "2025set1-q35",
+  "year": "2025 Set 1",
+  "qno": 35,
+  "subject": "Programming & DS",
+  "type": "NAT",
+  "marks": 1,
+  "q": "The height of a rooted tree is the maximum number of edges on a path from the root to a leaf. A Min-Heap T stores 32 keys. The height of T is ______.",
+  "exp": "A heap is a complete binary tree: levels 0–4 hold 31 keys, and the 32nd starts level 5. Height = $\\lfloor \\log_2 32 \\rfloor = 5$.",
+  "answer": [
+   5,
+   5
+  ]
+ },
+ {
+  "id": "2025set1-q36",
+  "year": "2025 Set 1",
+  "qno": 36,
+  "subject": "Computer Organization",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "A memory system has 1M bytes of main memory, a 16K-byte direct-mapped cache, 20-bit addresses and 16-byte blocks (byte addressable). How many bits are required to store all the tag values?",
+  "exp": "There are $2^{14}/2^4 = 2^{10}$ lines, and tag = 20 − 14 = 6 bits. Total $6 \\times 2^{10}$ bits.",
+  "options": [
+   "$6 \\times 2^{10}$",
+   "$8 \\times 2^{10}$",
+   "$2^{12}$",
+   "$2^{14}$"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2025set1-q37",
+  "year": "2025 Set 1",
+  "qno": 37,
+  "subject": "Computer Organization",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "A processor has 64 general-purpose registers and 50 distinct instruction types, with 32-bit instructions. What is the maximum number of bits that can be used for the immediate operand in an instruction like ADD R1, #25 (R1 = R1 + 25)?",
+  "exp": "Opcode needs 6 bits (50 types) and the register needs 6 bits: 32 − 12 = **20**.",
+  "options": [
+   "16",
+   "20",
+   "22",
+   "24"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2025set1-q38",
+  "year": "2025 Set 1",
+  "qno": 38,
+  "subject": "Operating Systems",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "Two processors M1 and M2 run four processes P1, P2, P3, P4 with CPU bursts 20, 16, 25 and 10 ms, all arriving together. Non-preemptive priority scheduling:\n- M1's priority order: P1 > P3 > P2 > P4\n- M2's priority order: P2 > P3 > P4 > P1\nA process goes to a free processor if no higher-priority (for that processor) process is waiting. What is the average waiting time (ms)?",
+  "exp": "At t = 0, M1 takes P1 and M2 takes P2. M2 frees at 16 and takes P3 (16–41). M1 frees at 20 and takes P4 (20–30). Waits are 0, 0, 16 and 20, so the average is **9**.",
+  "options": [
+   "9.00",
+   "8.75",
+   "6.50",
+   "7.50"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2025set1-q39",
+  "year": "2025 Set 1",
+  "qno": 39,
+  "subject": "Databases",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "Relations teams(tid, tname) and players(pid, pname, tid). Which tuple relational calculus query returns the names of players who play for the team named 'MI'?",
+  "exp": "p must range over players and t over teams, with the join condition p.tid = t.tid. C forgets the join, and B and D mix up the relations.",
+  "options": [
+   "$\\{p.pname \\mid p \\in players \\wedge \\exists t(t \\in teams \\wedge p.tid = t.tid \\wedge t.tname = 'MI')\\}$",
+   "$\\{p.pname \\mid p \\in teams \\wedge \\exists t(t \\in players \\wedge p.tid = t.tid \\wedge t.tname = 'MI')\\}$",
+   "$\\{p.pname \\mid p \\in players \\wedge \\exists t(t \\in teams \\wedge t.tname = 'MI')\\}$",
+   "$\\{p.pname \\mid p \\in teams \\wedge \\exists t(t \\in players \\wedge t.tname = 'MI')\\}$"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2025set1-q41",
+  "year": "2025 Set 1",
+  "qno": 41,
+  "subject": "Engineering Mathematics",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "Let $A = \\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix}$. What are the eigenvalues of $A^{13}$?",
+  "exp": "The eigenvalues of A are $\\pm\\sqrt2$, so $A^{13}$ has $(\\pm\\sqrt2)^{13} = \\pm 2^6\\sqrt2 = \\pm64\\sqrt2$.",
+  "options": [
+   "1, −1",
+   "$2\\sqrt2, -2\\sqrt2$",
+   "$4\\sqrt2, -4\\sqrt2$",
+   "$64\\sqrt2, -64\\sqrt2$"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "2025set1-q42",
+  "year": "2025 Set 1",
+  "qno": 42,
+  "subject": "Digital Logic",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "$F(b_3, b_2, b_1, b_0) = \\sum(0, 2, 4, 8, 10, 11, 12)$, with $b_3$ the most significant bit and no don't cares. Which is the CORRECT minimized expression for F?",
+  "exp": "- $\\bar b_1\\bar b_0$ covers 0, 4, 8, 12.\n- $\\bar b_2\\bar b_0$ covers 0, 2, 8, 10.\n- Minterm 11 (1011) needs $b_3\\bar b_2b_1$.\n\nOption A matches F exactly.",
+  "options": [
+   "$\\bar b_1\\bar b_0 + \\bar b_2\\bar b_0 + b_1\\bar b_2b_3$",
+   "$\\bar b_1\\bar b_0 + \\bar b_2\\bar b_0$",
+   "$\\bar b_2\\bar b_0 + b_1b_2b_3$",
+   "$\\bar b_0\\bar b_2 + \\bar b_3$"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2025set1-q43",
+  "year": "2025 Set 1",
+  "qno": 43,
+  "subject": "Algorithms",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "G is an undirected, unweighted graph with 100 vertices whose largest shortest-path distance (diameter) is 30. Let T be any BFS tree of G. Which option is CORRECT for every such G?",
+  "exp": "Two vertices at distance 30 must both be within height h of the BFS root, so 30 ≤ 2h and h ≥ 15. The exact height depends on which vertex is the root.",
+  "options": [
+   "The height of T is exactly 15.",
+   "The height of T is exactly 30.",
+   "The height of T is at least 15.",
+   "The height of T is at least 30."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2025set1-q44",
+  "year": "2025 Set 1",
+  "qno": 44,
+  "subject": "Theory of Computation",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "Over {a, b}: $L_1 = \\{\\alpha\\beta\\alpha \\mid \\alpha \\in \\{a,b\\}^+, \\beta \\in \\{a,b\\}^+\\}$ and $L_2 = \\{\\alpha\\beta\\alpha \\mid \\alpha \\in \\{a\\}^+, \\beta \\in \\{a,b\\}^+\\}$. Which statement is CORRECT?",
+  "exp": "$L_2 = a^+(a+b)^+a^+$, which is regular (any a-block at both ends will do).\n$L_1$ is not regular. Intersect it with the regular set $ab^+ab^+$: a word $ab^iab^j$ is in $L_1$ only when the border is $\\alpha = ab^j$, which needs $i > j$. $\\{ab^iab^j \\mid i > j\\}$ is not regular, so $L_1$ can't be either.",
+  "options": [
+   "Both $L_1$ and $L_2$ are regular languages.",
+   "$L_1$ is a regular language but $L_2$ is not a regular language.",
+   "$L_1$ is not a regular language but $L_2$ is a regular language.",
+   "Neither $L_1$ nor $L_2$ is a regular language."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2025set1-q45",
+  "year": "2025 Set 1",
+  "qno": 45,
+  "subject": "Theory of Computation",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "Over {a, b, c}: $L_1 = \\{a^mb^mc^{m+n} \\mid m, n \\ge 1\\}$ and $L_2 = \\{a^mb^nc^{m+n} \\mid m, n \\ge 1\\}$. Which statement is CORRECT?",
+  "exp": "$L_2$: push for every a and b, then pop one per c. $L_1$ needs a = b *and* c ≥ that count, i.e. two comparisons, which a single stack can't do.",
+  "options": [
+   "Both $L_1$ and $L_2$ are context-free languages.",
+   "$L_1$ is a context-free language but $L_2$ is not.",
+   "$L_1$ is not a context-free language but $L_2$ is.",
+   "Neither $L_1$ nor $L_2$ are context-free languages."
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2025set1-q46",
+  "year": "2025 Set 1",
+  "qno": 46,
+  "subject": "Compiler Design",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "Which statements are TRUE while computing First and Follow during top-down parsing?",
+  "exp": "ε goes into FIRST sets, never FOLLOW sets. The end marker ＄ goes into FOLLOW(start symbol).",
+  "options": [
+   "For a production $A \\to \\epsilon$, ε will be added to First(A).",
+   "If there is any input right end marker, it will be added to First(S), where S is the start symbol.",
+   "For a production $A \\to \\epsilon$, ε will be added to Follow(A).",
+   "If there is any input right end marker, it will be added to Follow(S), where S is the start symbol."
+  ],
+  "answer": [
+   0,
+   3
+  ]
+ },
+ {
+  "id": "2025set1-q47",
+  "year": "2025 Set 1",
+  "qno": 47,
+  "subject": "Databases",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "Schema team(name, city, owner) with FDs {name → city, name → owner} is decomposed into t1(name, city) and t2(name, owner). Which statements are TRUE?",
+  "exp": "name is a key of team, so team is already in BCNF (and 3NF). Both parts are in BCNF, and they share name, which is a key of each, so the join is lossless.",
+  "options": [
+   "The relation team is NOT in BCNF.",
+   "The relations t1 and t2 are in BCNF.",
+   "The decomposition constitutes a lossless join.",
+   "The relation team is NOT in 3NF."
+  ],
+  "answer": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "2025set1-q48",
+  "year": "2025 Set 1",
+  "qno": 48,
+  "subject": "Discrete Mathematics",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "Which predicate logic formulae correctly represent \"Everyone has exactly one mother\"? (mother(y, x): y is the mother of x; noteq(x, y): x and y are not equal)",
+  "exp": "B and D both say each x has some mother y and no one other than y is x's mother. A only says some z isn't a mother, and C is trivially true.",
+  "options": [
+   "$\\forall x\\exists y\\exists z(mother(y,x) \\wedge \\lnot mother(z,x))$",
+   "$\\forall x\\exists y[mother(y,x) \\wedge \\forall z(noteq(z,y) \\to \\lnot mother(z,x))]$",
+   "$\\forall x\\forall y[mother(y,x) \\to \\exists z(mother(z,x) \\wedge \\lnot noteq(z,y))]$",
+   "$\\forall x\\exists y[mother(y,x) \\wedge \\lnot\\exists z(noteq(z,y) \\wedge mother(z,x))]$"
+  ],
+  "answer": [
+   1,
+   3
+  ]
+ },
+ {
+  "id": "2025set1-q49",
+  "year": "2025 Set 1",
+  "qno": 49,
+  "subject": "Discrete Mathematics",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "A = {0, 1, 2, 3, …} and F is the set of functions from A to A. For f1, f2 ∈ F, define (f1 ⊙ f2)(n) = f1(n) + f2(n). Which is CORRECT about (F, ⊙)?",
+  "exp": "Pointwise addition is closed, associative and commutative, and the zero function is the identity. Values are non-negative, so there are no inverses: it is a commutative monoid, not a group.",
+  "options": [
+   "(F, ⊙) is an Abelian group.",
+   "(F, ⊙) is an Abelian monoid.",
+   "(F, ⊙) is a non-Abelian group.",
+   "(F, ⊙) is a non-Abelian monoid."
+  ],
+  "answer": [
+   1
+  ]
+ },
+ {
+  "id": "2025set1-q51",
+  "year": "2025 Set 1",
+  "qno": 51,
+  "subject": "Operating Systems",
+  "type": "NAT",
+  "marks": 2,
+  "q": "A 512 MB disk is divided into 64 KB blocks. A file is stored with linked allocation, where each block reserves 4 bytes for the next-block pointer (the last holds a 4-byte NULL). A 1 MB file is stored. With 1K = $2^{10}$ and 1M = $2^{20}$, the space in bytes wasted due to internal fragmentation is ______.",
+  "exp": "Each block holds 65536 − 4 = 65532 data bytes. 1 MB = 1,048,576 bytes needs ⌈1048576 / 65532⌉ = 17 blocks.\nWasted space = 17 × 65532 − 1048576 = **65468** bytes.",
+  "answer": [
+   65468,
+   65468
+  ]
+ },
+ {
+  "id": "2025set1-q52",
+  "year": "2025 Set 1",
+  "qno": 52,
+  "subject": "Compiler Design",
+  "type": "NAT",
+  "marks": 2,
+  "q": "The 3-address code below is split into basic blocks. The number of basic blocks is ______.\n```\n1001: i = 1\n1002: j = 1\n1003: t1 = 10*i\n1004: t2 = t1+j\n1005: t3 = 8*t2\n1006: t4 = t3-88\n1007: a[t4] = 0.0\n1008: j = j+1\n1009: if j <= 10 goto 1003\n1010: i = i+1\n1011: if i <= 10 goto 1002\n1012: i = 1\n1013: t5 = i-1\n1014: t6 = 88*t5\n1015: a[t6] = 1.0\n1016: i = i+1\n1017: if i <= 10 goto 1013\n```",
+  "exp": "Leaders are 1001 (first), the jump targets 1002, 1003 and 1013, and the instructions after jumps, 1010 and 1012. That gives **6** blocks.",
+  "answer": [
+   6,
+   6
+  ]
+ },
+ {
+  "id": "2025set1-q54",
+  "year": "2025 Set 1",
+  "qno": 54,
+  "subject": "Operating Systems",
+  "type": "NAT",
+  "marks": 2,
+  "q": "A modified optimal page replacement policy predicts only the next 4 page references (including the current one) when choosing a victim. The reference string is 1, 3, 2, 4, 2, 3, 1, 2, 4, 3, 1, 4, with three initially empty frames. The number of page faults is ______.",
+  "exp": "- 1, 3, 2 fault (frames fill): 3 faults.\n- 4 faults. The window is 4, 2, 3, 1, and 1 is needed latest, so evict 1. Frames: 4, 3, 2.\n- 2 and 3 hit.\n- 1 faults. The window is 1, 2, 4, 3, and 3 is farthest, so evict 3. Frames: 4, 1, 2.\n- 2 and 4 hit.\n- 3 faults. The window is 3, 1, 4, and 2 isn't in it, so evict 2.\n- 1 and 4 hit.\n\nTotal: **6** faults.",
+  "answer": [
+   6,
+   6
+  ]
+ },
+ {
+  "id": "2025set1-q56",
+  "year": "2025 Set 1",
+  "qno": 56,
+  "subject": "Engineering Mathematics",
+  "type": "NAT",
+  "marks": 2,
+  "q": "A 5-bit message is sent over a noisy channel where each bit flips independently with probability 0.01. The probability that the message is delivered error-free is ______ (three decimal places).",
+  "exp": "$0.99^5 \\approx 0.951$.",
+  "answer": [
+   0.949,
+   0.952
+  ]
+ },
+ {
+  "id": "2025set1-q58",
+  "year": "2025 Set 1",
+  "qno": 58,
+  "subject": "Engineering Mathematics",
+  "type": "NAT",
+  "marks": 2,
+  "q": "A probability density is $P(x) = Cx^2$ for $1 \\le x \\le 4$ and 0 otherwise. The probability $P(2 \\le x \\le 3)$ is ______ (three decimal places).",
+  "exp": "$C \\cdot \\frac{4^3 - 1}{3} = 1$, so $C = \\frac{1}{21}$. Then $P = \\frac{1}{21} \\cdot \\frac{27 - 8}{3} = \\frac{19}{63} \\approx 0.302$.",
+  "answer": [
+   0.3,
+   0.302
+  ]
+ },
+ {
+  "id": "2025set1-q59",
+  "year": "2025 Set 1",
+  "qno": 59,
+  "subject": "Digital Logic",
+  "type": "NAT",
+  "marks": 2,
+  "q": "A finite state machine with input X and output f has this state table (next state for X=0, X=1; output for X=0, X=1):\n\n| State | Next (X=0) | Next (X=1) | f (X=0) | f (X=1) |\n|---|---|---|---|---|\n| A | F | B | 0 | 0 |\n| B | D | C | 0 | 0 |\n| C | F | E | 0 | 0 |\n| D | G | A | 1 | 0 |\n| E | D | C | 0 | 0 |\n| F | F | B | 1 | 1 |\n| G | G | H | 0 | 1 |\n| H | G | A | 1 | 0 |\n\nThe minimum number of states required to realize this FSM is ______.",
+  "exp": "B and E have identical rows, so they merge. D and H then also match (both go to G and A with outputs 1, 0). After that, A and C behave the same. That leaves {A, C}, {B, E}, {D, H}, F and G: **5** states.",
+  "answer": [
+   5,
+   5
+  ]
+ },
+ {
+  "id": "2025set1-q61",
+  "year": "2025 Set 1",
+  "qno": 61,
+  "subject": "Programming & DS",
+  "type": "NAT",
+  "marks": 2,
+  "q": "```c\n#include <stdio.h>\nint foo(int S[],int size){\n    if(size == 0) return 0;\n    if(size == 1) return 1;\n    if(S[0] != S[1]) return 1+foo(S+1,size-1);\n    return foo(S+1,size-1);\n}\nint main(){\n    int A[]={0,1,2,2,2,0,0,1,1};\n    printf(\"%d\",foo(A,9));\n    return 0;\n}\n```\nThe value printed by the program is ______.",
+  "exp": "foo counts runs of equal neighbours: 0 | 1 | 2 2 2 | 0 0 | 1 1, which is **5** runs.",
+  "answer": [
+   5,
+   5
+  ]
+ },
+ {
+  "id": "2025set1-q63",
+  "year": "2025 Set 1",
+  "qno": 63,
+  "subject": "Programming & DS",
+  "type": "NAT",
+  "marks": 2,
+  "q": "```c\n#include <stdio.h>\nint gate (int n) {\n    int d, t, newnum, turn;\n    newnum = turn = 0; t=1;\n    while (n>=t) t *= 10;\n    t /=10;\n    while (t>0) {\n        d = n/t;\n        n = n%t;\n        t /= 10;\n        if (turn) newnum = 10*newnum + d;\n        turn = (turn + 1) % 2;\n    }\n    return newnum;\n}\nint main () {\n    printf (\"%d\", gate(14362));\n    return 0;\n}\n```\nThe value printed by the program is ______.",
+  "exp": "It reads the digits left to right (1, 4, 3, 6, 2) and keeps every second one, starting with the 2nd: 4 and 6, giving **46**.",
+  "answer": [
+   46,
+   46
+  ]
+ },
+ {
+  "id": "2025set1-q65",
+  "year": "2025 Set 1",
+  "qno": 65,
+  "subject": "Algorithms",
+  "type": "NAT",
+  "marks": 2,
+  "q": "In double hashing, $h_1(k) = k \\bmod 11$ and $h_2(k) = 1 + (k \\bmod 7)$, with table size m = 11 and probe $i$ at $[h_1(k) + i\\,h_2(k)] \\bmod 11$. The keys 63, 50, 25, 79, 67, 24 are inserted in that order. The slot where key 24 is stored is ______.",
+  "exp": "- 63 → slot 8, 50 → slot 6, 25 → slot 3, 79 → slot 2.\n- 67 → slot 1 is free, so it goes there.\n- 24: h₁ = 2 (taken). h₂ = 1 + 3 = 4, so it probes 6 (taken), then 10, which is free. Slot **10**.",
+  "answer": [
+   10,
+   11
+  ]
+ },
+ {
+  "id": "2024set2-q1",
+  "year": "2024 Set 2",
+  "qno": 1,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "If '→' denotes increasing order of intensity, then the meaning of the words [walk → jog → sprint] is analogous to [bothered → ________ → daunted]. Which option fills the blank?",
+  "exp": "Bothered, then *fazed* (unsettled), then daunted (intimidated) shows increasing intensity.",
+  "options": [
+   "phased",
+   "phrased",
+   "fazed",
+   "fused"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2024set2-q2",
+  "year": "2024 Set 2",
+  "qno": 2,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Two wizards try to create a spell using all four elements (water, air, fire and earth), mixing them in all possible orders and working independently. After trying all possible orders, they conclude the spell does not work. How many attempts does each wizard make?",
+  "exp": "Each wizard tries every order of 4 elements: 4! = **24**.",
+  "options": [
+   "24",
+   "48",
+   "16",
+   "12"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set2-q3",
+  "year": "2024 Set 2",
+  "qno": 3,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "In a college of 10,000 students, 1,500 like neither their core branches nor other branches. The number who like their core branches is 1/4th of the number who like other branches. 500 like both. The number of students who like their core branches is",
+  "exp": "8,500 like at least one. With core = c and other = 4c: c + 4c − 500 = 8500, so c = **1,800**.",
+  "options": [
+   "1,800",
+   "3,500",
+   "1,600",
+   "1,500"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set2-q4",
+  "year": "2024 Set 2",
+  "qno": 4,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "For positive real x and y, if $\\ln\\left(\\frac{x+y}{2}\\right) = \\frac12[\\ln x + \\ln y]$, then $\\frac xy + \\frac yx$ is",
+  "exp": "$\\frac{x+y}{2} = \\sqrt{xy}$, i.e. the arithmetic mean equals the geometric mean, which happens only when $x = y$. Then the sum is 1 + 1 = **2**.",
+  "options": [
+   "1",
+   "1/2",
+   "2",
+   "4"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2024set2-q5",
+  "year": "2024 Set 2",
+  "qno": 5,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "In the sequence 6, 9, 14, x, 30, 41, a possible value of x is",
+  "exp": "The differences are 3, 5, 7, 9, 11, so x = 14 + 7 = **21** (and 21 + 9 = 30 ✓).",
+  "options": [
+   "25",
+   "21",
+   "18",
+   "20"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2024set2-q6",
+  "year": "2024 Set 2",
+  "qno": 6,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "Sequence the following sentences in a coherent passage.\nP: This fortuitous geological event generated a colossal amount of energy and heat that resulted in the rocks rising to an average height of 4 km across the contact zone.\nQ: Thus, the geophysicists tend to think of the Himalayas as an active geological event rather than as a static geological feature.\nR: The natural process of the cooling of this massive edifice absorbed large quantities of atmospheric carbon dioxide, altering the earth's atmosphere and making it better suited for life.\nS: Many millennia ago, a breakaway chunk of bedrock from the Antarctic Plate collided with the massive Eurasian Plate.",
+  "exp": "S (the collision), then P (*this event* raised the rocks), then R (*this edifice* cooled), then Q (*thus*, the conclusion).",
+  "options": [
+   "QPSR",
+   "QSPR",
+   "SPRQ",
+   "SRPQ"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2024set2-q7",
+  "year": "2024 Set 2",
+  "qno": 7,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "A person sold two different items at the same price. He made 10% profit on one and 10% loss on the other. In selling these two items, the person made a total of",
+  "exp": "With selling price S, the costs are $\\frac{S}{1.1}$ and $\\frac{S}{0.9}$, totalling $\\frac{2S}{0.99}$. Revenue is 2S, so it is a **1% loss**.",
+  "options": [
+   "1% profit",
+   "2% profit",
+   "1% loss",
+   "2% loss"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2024set2-q9",
+  "year": "2024 Set 2",
+  "qno": 9,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "A cube is to be cut into 8 pieces of equal size and shape. Each cut must be straight and must go all the way to the other end of the cube. The minimum number of such cuts required is",
+  "exp": "One cut through the middle along each of the three axes gives 2 × 2 × 2 = 8 equal cubes.",
+  "options": [
+   "3",
+   "4",
+   "7",
+   "8"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set2-q11",
+  "year": "2024 Set 2",
+  "qno": 11,
+  "subject": "Computer Organization",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "A computer has a 4 MHz processor. Its DMA controller can transfer 8 bytes in 1 cycle from a device to main memory through cycle stealing at regular intervals. What is the data transfer rate (in bits per second) of the DMA controller if 1% of the processor cycles are used for DMA?",
+  "exp": "1% of 4 × 10⁶ cycles is 40,000 cycles/s, each moving 8 bytes: 320,000 B/s = **25,60,000 bits/s**.",
+  "options": [
+   "2,56,000",
+   "3,200",
+   "25,60,000",
+   "32,000"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2024set2-q12",
+  "year": "2024 Set 2",
+  "qno": 12,
+  "subject": "Discrete Mathematics",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Let p: \"Fail grade can be given.\" and q: \"Student scores more than 50% marks.\" Represent: \"Fail grade cannot be given when student scores more than 50% marks.\"",
+  "exp": "*When* q holds, a fail grade can't be given: $q \\to \\lnot p$.",
+  "options": [
+   "$q \\to \\lnot p$",
+   "$q \\to p$",
+   "$p \\to q$",
+   "$\\lnot p \\to q$"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set2-q13",
+  "year": "2024 Set 2",
+  "qno": 13,
+  "subject": "Programming & DS",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Consider the following C program. Assume parameters to a function are evaluated from right to left.\n```c\n#include <stdio.h>\nint g(int p) { printf(\"%d\", p); return p; }\nint h(int q) { printf(\"%d\", q); return q; }\nvoid f(int x, int y) {\n    g(x);\n    h(y);\n}\nint main() {\n    f(g(10), h(20));\n}\n```\nWhich is the CORRECT output?",
+  "exp": "Arguments go right to left: h(20) prints 20, then g(10) prints 10. Inside f, g(10) prints 10 and h(20) prints 20. Output: **20101020**.",
+  "options": [
+   "20101020",
+   "10202010",
+   "20102010",
+   "10201020"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set2-q14",
+  "year": "2024 Set 2",
+  "qno": 14,
+  "subject": "Computer Organization",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "IEEE 754 single precision is: Sign (1 bit), Exponent (8 bits), Mantissa (23 bits). Choose the largest floating-point number:\n(A) 0 | 0111 1111 | 111…1\n(B) 0 | 1111 1110 | 111…1\n(C) 0 | 1111 1111 | 111…1\n(D) 0 | 0111 1111 | 000…0",
+  "exp": "An all-ones exponent with a non-zero mantissa (C) is NaN, which isn't a number. (B) has the largest finite exponent with the largest mantissa, about $2^{128}$. A and D are around 1–2.",
+  "options": [
+   "Option (A)",
+   "Option (B)",
+   "Option (C)",
+   "Option (D)"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2024set2-q15",
+  "year": "2024 Set 2",
+  "qno": 15,
+  "subject": "Algorithms",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Let $T(0) = 1$, $T(1) = 2$ and $T(n) = 5T(n-1) - 6T(n-2)$ for $n \\ge 2$. Which statement is TRUE?",
+  "exp": "The roots are 2 and 3, so $T(n) = a2^n + b3^n$. From $a + b = 1$ and $2a + 3b = 2$: $b = 0$ and $a = 1$, so $T(n) = 2^n$ exactly.",
+  "options": [
+   "$T(n) = \\Theta(2^n)$",
+   "$T(n) = \\Theta(n2^n)$",
+   "$T(n) = \\Theta(3^n)$",
+   "$T(n) = \\Theta(n3^n)$"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set2-q16",
+  "year": "2024 Set 2",
+  "qno": 16,
+  "subject": "Engineering Mathematics",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Let f be a continuous function from ℝ to ℝ such that $f(x) = 1 - f(2 - x)$. What is $\\int_0^2 f(x)\\,dx$?",
+  "exp": "Substituting $x \\to 2 - x$ gives $\\int_0^2 f = \\int_0^2 (1 - f) = 2 - \\int_0^2 f$. So the integral is **1**.",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "−1"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2024set2-q17",
+  "year": "2024 Set 2",
+  "qno": 17,
+  "subject": "Discrete Mathematics",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Let A be the adjacency matrix of a simple undirected graph G. Suppose A is its own inverse. Which statement is always TRUE?",
+  "exp": "$A^2 = I$ means each diagonal entry, the degree, is 1, and no two vertices share a neighbour. Every vertex has exactly one neighbour: a perfect matching.",
+  "options": [
+   "G is a cycle",
+   "G is a perfect matching",
+   "G is a complete graph",
+   "There is no such graph G"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2024set2-q18",
+  "year": "2024 Set 2",
+  "qno": 18,
+  "subject": "Engineering Mathematics",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "When six unbiased dice are rolled simultaneously, the probability of getting all distinct numbers (1, 2, 3, 4, 5 and 6) is",
+  "exp": "$\\frac{6!}{6^6} = \\frac{720}{46656} = \\frac{5}{324}$.",
+  "options": [
+   "$\\frac{1}{324}$",
+   "$\\frac{5}{324}$",
+   "$\\frac{7}{324}$",
+   "$\\frac{11}{324}$"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2024set2-q19",
+  "year": "2024 Set 2",
+  "qno": 19,
+  "subject": "Databases",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Once the DBMS informs the user that a transaction has been successfully completed, its effect should persist even if the system crashes before all its changes are reflected on disk. This property is called",
+  "exp": "Committed changes survive crashes (through the log). That is durability.",
+  "options": [
+   "durability",
+   "atomicity",
+   "consistency",
+   "isolation"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set2-q20",
+  "year": "2024 Set 2",
+  "qno": 20,
+  "subject": "Databases",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "In the context of owner and weak entity sets in the ER model, which statement is TRUE?",
+  "exp": "A weak entity can't exist without its owner, so it participates totally. An owner may have no weak entities.",
+  "options": [
+   "The weak entity set MUST have total participation in the identifying relationship",
+   "The owner entity set MUST have total participation in the identifying relationship",
+   "Both weak and owner entity sets MUST have total participation in the identifying relationship",
+   "Neither weak entity set nor owner entity set MUST have total participation in the identifying relationship"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set2-q21",
+  "year": "2024 Set 2",
+  "qno": 21,
+  "subject": "Compiler Design",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Match Set X to Set Y: P. Lexical Analyzer, Q. Syntax Analyzer, R. Intermediate Code Generator, S. Code Optimizer; 1. Abstract Syntax Tree, 2. Token, 3. Parse Tree, 4. Constant Folding.",
+  "exp": "The lexer produces tokens, the parser builds the parse tree, intermediate code is built from the AST, and the optimiser does constant folding.",
+  "options": [
+   "P–4; Q–1; R–3; S–2",
+   "P–2; Q–3; R–1; S–4",
+   "P–2; Q–1; R–3; S–4",
+   "P–4; Q–3; R–2; S–1"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2024set2-q23",
+  "year": "2024 Set 2",
+  "qno": 23,
+  "subject": "Computer Networks",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Node X has a TCP connection to node Y through IP router R. Ethernet switch S is the first switch between X and R. For a packet from X to Y, which statements are TRUE about its destination IP and MAC addresses when it leaves X?",
+  "exp": "The IP destination is always the final host, Y. The MAC destination is the next IP hop, router R. A switch is transparent and has no MAC address in the path.",
+  "options": [
+   "The destination IP address is the IP address of R",
+   "The destination IP address is the IP address of Y",
+   "The destination MAC address is the MAC address of S",
+   "The destination MAC address is the MAC address of Y"
+  ],
+  "answer": [
+   1
+  ]
+ },
+ {
+  "id": "2024set2-q24",
+  "year": "2024 Set 2",
+  "qno": 24,
+  "subject": "Operating Systems",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Which tasks are the responsibility of the memory management unit (MMU) in a system with paging?",
+  "exp": "The MMU is hardware: it translates addresses and raises page-fault or protection traps. Allocating page tables is the operating system's job.",
+  "options": [
+   "Allocate a new page table for a newly created process",
+   "Translate a virtual address to a physical address using the page table",
+   "Raise a trap when a virtual address is not found in the page table",
+   "Raise a trap when a process tries to write to a page marked with read-only permission in the page table"
+  ],
+  "answer": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "2024set2-q25",
+  "year": "2024 Set 2",
+  "qno": 25,
+  "subject": "Operating Systems",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "A process P is running. Which events will always trigger a context switch that moves P to a non-running state (e.g. ready or blocked)?",
+  "exp": "P must wait for the disk in both A and B. The disk interrupt (C) and the timer (D) may just be handled and return to P, for example if its time slice isn't over.",
+  "options": [
+   "P makes a blocking system call to read a block of data from the disk",
+   "P tries to access a page that is in the swap space, triggering a page fault",
+   "An interrupt is raised by the disk to deliver data requested by some other process",
+   "A timer interrupt is raised by the hardware"
+  ],
+  "answer": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "2024set2-q26",
+  "year": "2024 Set 2",
+  "qno": 26,
+  "subject": "Databases",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Which file organizations are I/O efficient for the scan operation in a DBMS?",
+  "exp": "Sorted and heap files store records contiguously, so a scan reads each page once. Unclustered indexes jump to a random page for every record.",
+  "options": [
+   "Sorted",
+   "Heap",
+   "Unclustered tree index",
+   "Unclustered hash index"
+  ],
+  "answer": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "2024set2-q27",
+  "year": "2024 Set 2",
+  "qno": 27,
+  "subject": "Databases",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Which statements about the Two Phase Locking (2PL) protocol are TRUE?",
+  "exp": "2PL has a growing phase, then a shrinking phase: no new locks after the first release. This guarantees conflict serializability but does not prevent deadlocks. (B) describes releasing locks immediately, which is not 2PL.",
+  "options": [
+   "2PL permits only serializable schedules",
+   "With 2PL, a transaction always locks the data item being read or written just before every operation and always releases the lock just after the operation",
+   "With 2PL, once a lock is released on any data item inside a transaction, no more locks on any data item can be obtained inside that transaction",
+   "A deadlock is possible with 2PL"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "2024set2-q28",
+  "year": "2024 Set 2",
+  "qno": 28,
+  "subject": "Computer Networks",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Which statements about IPv4 fragmentation are TRUE?",
+  "exp": "In IPv4 any router can fragment a datagram, but only the destination reassembles it.",
+  "options": [
+   "The fragmentation of an IP datagram is performed only at the source of the datagram",
+   "The fragmentation of an IP datagram is performed at any IP router which finds that the size of the datagram to be transmitted exceeds the MTU",
+   "The reassembly of fragments is performed only at the destination of the datagram",
+   "The reassembly of fragments is performed at all intermediate routers along the path from the source to the destination"
+  ],
+  "answer": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "2024set2-q29",
+  "year": "2024 Set 2",
+  "qno": 29,
+  "subject": "Compiler Design",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Which statements are FALSE?",
+  "exp": "L-attributed definitions can always be evaluated in a single left-to-right depth-first pass, so B is false. Bottom-up parsing can't handle every L-attributed definition on an LR(1) grammar, so D is false.",
+  "options": [
+   "An attribute grammar is a syntax-directed definition (SDD) in which the functions in the semantic rules have no side effects",
+   "The attributes in a L-attributed definition cannot always be evaluated in a depth-first order",
+   "Synthesized attributes can be evaluated by a bottom-up parser as the input is parsed",
+   "All L-attributed definitions based on LR(1) grammar can be evaluated using a bottom-up parsing strategy"
+  ],
+  "answer": [
+   1,
+   3
+  ]
+ },
+ {
+  "id": "2024set2-q30",
+  "year": "2024 Set 2",
+  "qno": 30,
+  "subject": "Digital Logic",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "For a Boolean variable x, which statements are FALSE?",
+  "exp": "$x + 1 = 1$ (not x), and $x \\cdot x = x$ (not 0).",
+  "options": [
+   "$x \\cdot 1 = x$",
+   "$x + 1 = x$",
+   "$x \\cdot x = 0$",
+   "$x + \\bar x = 1$"
+  ],
+  "answer": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "2024set2-q31",
+  "year": "2024 Set 2",
+  "qno": 31,
+  "subject": "Computer Organization",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Instruction format: Opcode destination, source1, source2. In a pipelined processor:\n```\nI1: DIV R3, R1, R2\nI2: SUB R5, R3, R4\nI3: ADD R3, R5, R6\nI4: MUL R7, R3, R8\n```\nWhich statements are TRUE?",
+  "exp": "I2 reads the R3 that I1 writes (RAW ✓). I1 and I3 both write R3, which is WAW, not WAR. I2 reads and then I3 writes R3, which is WAR, not RAW. I3 writes and then I4 reads, which is RAW, not WAW.",
+  "options": [
+   "There is a RAW dependency on R3 between I1 and I2",
+   "There is a WAR dependency on R3 between I1 and I3",
+   "There is a RAW dependency on R3 between I2 and I3",
+   "There is a WAW dependency on R3 between I3 and I4"
+  ],
+  "answer": [
+   0
+  ]
+ },
+ {
+  "id": "2024set2-q32",
+  "year": "2024 Set 2",
+  "qno": 32,
+  "subject": "Computer Networks",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Which fields of an IP header are always modified by any router before it forwards the IP packet?",
+  "exp": "Each router decrements the TTL, so it must recompute the header checksum.",
+  "options": [
+   "Source IP Address",
+   "Protocol",
+   "Time to Live (TTL)",
+   "Header Checksum"
+  ],
+  "answer": [
+   2,
+   3
+  ]
+ },
+ {
+  "id": "2024set2-q33",
+  "year": "2024 Set 2",
+  "qno": 33,
+  "subject": "Programming & DS",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Consider the following C function definition.\n```c\nint fX(char *a){\n    char *b = a;\n    while(*b)\n        b++;\n    return b - a;\n}\n```\nWhich statements are TRUE?",
+  "exp": "This is strlen: it walks to the terminating '\\0' and returns the length (4). Every option passes a properly terminated string, and the code compiles.",
+  "options": [
+   "The function call fX(\"abcd\") will always return a value",
+   "Assuming a character array c is declared as char c[] = \"abcd\" in main(), the function call fX(c) will always return a value",
+   "The code of the function will not compile",
+   "Assuming a character pointer c is declared as char *c = \"abcd\" in main(), the function call fX(c) will always return a value"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ]
+ },
+ {
+  "id": "2024set2-q34",
+  "year": "2024 Set 2",
+  "qno": 34,
+  "subject": "Discrete Mathematics",
+  "type": "NAT",
+  "marks": 1,
+  "q": "Let P be the partial order on {1, 2, 3, 4}: $P = \\{(x, x) \\mid x \\in \\{1,2,3,4\\}\\} \\cup \\{(1,2), (3,2), (3,4)\\}$. The number of total orders on {1, 2, 3, 4} that contain P is ______.",
+  "exp": "We need orderings with 1 before 2, 3 before 2 and 3 before 4. Listing them: 1342, 1324, 3142, 3124, 3412. That is **5**.",
+  "answer": [
+   5,
+   5
+  ]
+ },
+ {
+  "id": "2024set2-q35",
+  "year": "2024 Set 2",
+  "qno": 35,
+  "subject": "Algorithms",
+  "type": "NAT",
+  "marks": 1,
+  "q": "The distance of an integer array A is the minimum number of elements that must be replaced so the array becomes sorted in non-decreasing order. The distance of [2, 5, 3, 1, 4, 2, 6] is ______.",
+  "exp": "Keep the longest non-decreasing subsequence, e.g. 2, 3, 4, 6 (length 4), and replace the rest: 7 − 4 = **3**.",
+  "answer": [
+   3,
+   3
+  ]
+ },
+ {
+  "id": "2024set2-q36",
+  "year": "2024 Set 2",
+  "qno": 36,
+  "subject": "Programming & DS",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "What is the output of the following C program?\n```c\n#include <stdio.h>\nint main() {\n    double a[2] = {20.0, 25.0}, *p, *q;\n    p = a;\n    q = p + 1;\n    printf(\"%d,%d\", (int)(q - p), (int)(*q - *p));\n    return 0;\n}\n```",
+  "exp": "Pointer subtraction counts elements, not bytes: q − p = 1. The values differ by 25 − 20 = 5.",
+  "options": [
+   "4,8",
+   "1,5",
+   "8,5",
+   "1,8"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2024set2-q37",
+  "year": "2024 Set 2",
+  "qno": 37,
+  "subject": "Operating Systems",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "A single processor has processes A (0, 10), B (2, 6), C (4, 3) and D (6, 7), given as (arrival time, CPU burst). What are the average waiting times under preemptive SRTF and non-preemptive SJF?",
+  "exp": "- **SRTF:** A 0–2, B 2–8, C 8–11, D 11–18, A 18–26. Waits are 16, 0, 4, 5, so the average is **6**.\n- **NP-SJF:** A 0–10, C 10–13, B 13–19, D 19–26. Waits are 0, 6, 11, 13, so the average is **7.5**.",
+  "options": [
+   "SRTF = 6, NP-SJF = 7",
+   "SRTF = 6, NP-SJF = 7.5",
+   "SRTF = 7, NP-SJF = 7.5",
+   "SRTF = 7, NP-SJF = 8.5"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2024set2-q38",
+  "year": "2024 Set 2",
+  "qno": 38,
+  "subject": "Computer Networks",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "Which CIDR prefix exactly represents the range of IP addresses 10.12.2.0 to 10.12.3.255?",
+  "exp": "512 addresses need 9 host bits, giving /23. 10.12.2.0 is aligned to 512, so /23 covers exactly .2.0 to .3.255.",
+  "options": [
+   "10.12.2.0/23",
+   "10.12.2.0/24",
+   "10.12.0.0/22",
+   "10.12.2.0/22"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set2-q39",
+  "year": "2024 Set 2",
+  "qno": 39,
+  "subject": "Programming & DS",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "A binary search tree T is built by inserting all elements of a set V of distinct integers in some unknown order. Which statement is TRUE?",
+  "exp": "The inorder traversal of any BST is the sorted order, whatever the insertion order. The shape, and so the root, preorder and postorder, depends on that order.",
+  "options": [
+   "Inorder traversal of T can be determined from V",
+   "Root node of T can be determined from V",
+   "Preorder traversal of T can be determined from V",
+   "Postorder traversal of T can be determined from V"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set2-q40",
+  "year": "2024 Set 2",
+  "qno": 40,
+  "subject": "Compiler Design",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "Grammar with start symbol S and terminals {a, b, c, d}:\n$S \\to AaAb \\mid BbBa$, $A \\to cS \\mid \\epsilon$, $B \\to dS \\mid \\epsilon$\nPartially-filled LL(1) table (rows S, A, B; columns a, b, c, d, ＄):\n- S: a → $S \\to AaAb$; b → $S \\to BbBa$; c → (1); d → (2)\n- A: a → $A \\to \\epsilon$; b → (3); c → $A \\to cS$\n- B: a → (4); b → $B \\to \\epsilon$; d → $B \\to dS$\nWhich option represents the CORRECT combination for the numbered cells? (\"blank\" means empty)",
+  "exp": "FIRST(AaAb) includes c (from $A \\to cS$), and FIRST(BbBa) includes d. $A \\to \\epsilon$ goes under FOLLOW(A) = {a, b}, and $B \\to \\epsilon$ under FOLLOW(B) = {a, b}.",
+  "options": [
+   "(1) $S \\to AaAb$ (2) $S \\to BbBa$ (3) $A \\to \\epsilon$ (4) $B \\to \\epsilon$",
+   "(1) $S \\to BbBa$ (2) $S \\to AaAb$ (3) $A \\to \\epsilon$ (4) $B \\to \\epsilon$",
+   "(1) $S \\to AaAb$ (2) $S \\to BbBa$ (3) blank (4) blank",
+   "(1) $S \\to BbBa$ (2) $S \\to AaAb$ (3) blank (4) blank"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set2-q42",
+  "year": "2024 Set 2",
+  "qno": 42,
+  "subject": "Algorithms",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "This C snippet computes the length of the longest subarray of X (n positive integers) that contains at most two distinct integers. (P) and (Q) are missing.\n```c\nint first=0, second=0, len1=0, len2=0, maxlen=0;\nfor (int i=0; i < n; i++) {\n    if (X[i] == first) {\n        len2++; len1++;\n    } else if (X[i] == second) {\n        len2++;\n        len1 = (P);\n        second = first;\n    } else {\n        len2 = (Q);\n        len1 = 1; second = first;\n    }\n    if (len2 > maxlen) {\n        maxlen = len2;\n    }\n    first = X[i];\n}\n```\n(Hint: after iteration i, len1 is the length of the longest run of equal values ending at X[i], and len2 is the length of the longest subarray ending at X[i] with at most two distinct values.)",
+  "exp": "When X[i] switches to the other value, a new run starts, so len1 = 1. When a third value appears, the valid window is just the last run of `first` plus X[i]: len2 = len1 + 1.",
+  "options": [
+   "(P) len1+1 (Q) len2+1",
+   "(P) 1 (Q) len1+1",
+   "(P) 1 (Q) len2+1",
+   "(P) len2+1 (Q) len1+1"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2024set2-q43",
+  "year": "2024 Set 2",
+  "qno": 43,
+  "subject": "Compiler Design",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "For the expression x[i] = (p + r) ∗ −s[i] + u/w, the list of triples is:\n(0) + p r\n(1) ?\n(2) uminus (1)\n(3) ?\n(4) / u w\n(5) + (3) (4)\n(6) ?\n(7) = (6) (5)\nWhich option fills in the missing entries CORRECTLY?",
+  "exp": "(1) reads s[i] (=[]), (3) multiplies (0) by the negated (2), and (6) prepares the array store x[i] ([]=), which (7) then assigns.",
+  "options": [
+   "(1) =[] s i  (3) * (0) (2)  (6) []= x i",
+   "(1) []= s i  (3) − (0) (2)  (6) =[] x (5)",
+   "(1) =[] s i  (3) * (0) (2)  (6) []= x (5)",
+   "(1) []= s i  (3) − (0) (2)  (6) =[] x i"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set2-q44",
+  "year": "2024 Set 2",
+  "qno": 44,
+  "subject": "Engineering Mathematics",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "Let x and y be random variables (not necessarily independent) taking values in [0, 1]. Let $z = xy$, with means $\\bar x, \\bar y, \\bar z$. Which statement is TRUE?",
+  "exp": "Since $y \\le 1$, $xy \\le x$ always, so $\\bar z \\le \\bar x$. The comparison with $\\bar x\\bar y$ depends on correlation and can go either way.",
+  "options": [
+   "$\\bar z = \\bar x\\,\\bar y$",
+   "$\\bar z \\le \\bar x\\,\\bar y$",
+   "$\\bar z \\ge \\bar x\\,\\bar y$",
+   "$\\bar z \\le \\bar x$"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "2024set2-q45",
+  "year": "2024 Set 2",
+  "qno": 45,
+  "subject": "Databases",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "Person(pid, city) records each person's city. Using only selection, projection, cross product and rename, the minimum number of cross product operations needed to list the cities where at least 3 persons reside is",
+  "exp": "You need three copies of Person to find 3 different pids in the same city: P1 × P2 × P3, which is 2 cross products.",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2024set2-q46",
+  "year": "2024 Set 2",
+  "qno": 46,
+  "subject": "Operating Systems",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "Threads T1 and T2 share semaphores s1 = 1 and s2 = 0, and a global x = 0.\n```\n// T1            // T2\nwait(s1);        wait(s1);\nx = x+1;         x = x+1;\nprint(x);        print(x);\nwait(s2);        signal(s2);\nsignal(s1);      signal(s1);\n```\nWhich outcomes are possible?",
+  "exp": "If T1 enters first, it waits on s2 while holding s1, so T2 can never enter: deadlock after printing 1. If T2 goes first, it signals s2 and releases s1, so T1 can print 2 and finish.",
+  "options": [
+   "T1 runs first and prints 1, T2 runs next and prints 2",
+   "T2 runs first and prints 1, T1 runs next and prints 2",
+   "T1 runs first and prints 1, T2 does not print anything (deadlock)",
+   "T2 runs first and prints 1, T1 does not print anything (deadlock)"
+  ],
+  "answer": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "2024set2-q47",
+  "year": "2024 Set 2",
+  "qno": 47,
+  "subject": "Engineering Mathematics",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "Let A be an n × n real matrix and B obtained from A by swapping two rows. Which statements are TRUE?",
+  "exp": "A row swap flips the sign of the determinant, and the determinant stays non-zero. Swapping rows breaks symmetry and changes the diagonal (and so the trace) in general.",
+  "options": [
+   "The determinant of B is the negative of the determinant of A",
+   "If A is invertible, then B is also invertible",
+   "If A is symmetric, then B is also symmetric",
+   "If the trace of A is zero, then the trace of B is also zero"
+  ],
+  "answer": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "2024set2-q48",
+  "year": "2024 Set 2",
+  "qno": 48,
+  "subject": "Programming & DS",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "Stack S1 (capacity 4) holds 100, 200, 300, 400 (400 on top). Stack S2 (capacity 2) is empty. Allowed operations:\n- PushToS2: pop from S1 and push onto S2.\n- PushToS1: pop from S2 and push onto S1.\n- GenerateOutput: pop from S1 and output it.\n\nWhich output sequences can be generated?",
+  "exp": "To output 100 first, the other three elements would have to fit in S2, which holds only 2. So A is impossible. B, C and D can each be produced by parking at most two elements in S2.",
+  "options": [
+   "100, 200, 400, 300",
+   "200, 300, 400, 100",
+   "400, 200, 100, 300",
+   "300, 200, 400, 100"
+  ],
+  "answer": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "2024set2-q49",
+  "year": "2024 Set 2",
+  "qno": 49,
+  "subject": "Digital Logic",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "Which of the following is/are EQUAL to 224 in radix-5?",
+  "exp": "(224)₅ = 50 + 10 + 4 = 64. (100)₈ = 64, (50)₁₆ = 80, and (121)₇ = 49 + 14 + 1 = 64.",
+  "options": [
+   "64 in radix-10",
+   "100 in radix-8",
+   "50 in radix-16",
+   "121 in radix-7"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ]
+ },
+ {
+  "id": "2024set2-q51",
+  "year": "2024 Set 2",
+  "qno": 51,
+  "subject": "Algorithms",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "Let G be an undirected connected graph with positive integer edge weights, in which every spanning tree has even weight. Which statements are TRUE for every such G?",
+  "exp": "If a cycle had one even and one odd edge, swapping one for the other between two spanning trees would change the total's parity. So within each cycle all edges share a parity. Different cycles, or bridges, can differ.",
+  "options": [
+   "All edges in G have even weight",
+   "All edges in G have even weight OR all edges in G have odd weight",
+   "In each cycle C in G, all edges in C have even weight",
+   "In each cycle C in G, either all edges in C have even weight OR all edges in C have odd weight"
+  ],
+  "answer": [
+   3
+  ]
+ },
+ {
+  "id": "2024set2-q52",
+  "year": "2024 Set 2",
+  "qno": 52,
+  "subject": "Theory of Computation",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "A context-free grammar G has rules $S \\to aS$, $S \\to aSbS$, $S \\to c$. For $w \\in L(G)$, let $n_a(w)$, $n_b(w)$, $n_c(w)$ be the counts of a, b, c. Which statements are TRUE?",
+  "exp": "Each $aSbS$ adds one b and one more S, which eventually becomes a c. So $n_c = n_b + 1$ ✓.\nEvery b comes with an a, so $n_a \\ge n_b = n_c - 1 > n_c - 2$ ✓.\nA fails for \"c\" (0 a's and 0 b's).",
+  "options": [
+   "$n_a(w) > n_b(w)$",
+   "$n_a(w) > n_c(w) - 2$",
+   "$n_c(w) = n_b(w) + 1$",
+   "$n_c(w) = n_b(w) \\cdot 2$"
+  ],
+  "answer": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "2024set2-q53",
+  "year": "2024 Set 2",
+  "qno": 53,
+  "subject": "Operating Systems",
+  "type": "NAT",
+  "marks": 2,
+  "q": "A disk has rotation speed 6000 RPM, average seek time 5 ms, 500 sectors/track and 512-byte sectors. A file is stored in 3000 sectors located randomly on the disk. Assuming average rotational latency, the total time (in seconds, 2 decimals) to read the entire file is ______.",
+  "exp": "One rotation takes 10 ms, so average rotational latency is 5 ms, and one sector transfers in 10/500 = 0.02 ms.\nEach random sector costs 5 + 5 + 0.02 = 10.02 ms. × 3000 = **30.06 s**.",
+  "answer": [
+   29.5,
+   30.5
+  ]
+ },
+ {
+  "id": "2024set2-q54",
+  "year": "2024 Set 2",
+  "qno": 54,
+  "subject": "Computer Networks",
+  "type": "NAT",
+  "marks": 2,
+  "q": "A TCP connection has a congestion window of 12 MSS when a timeout occurs due to packet loss. If all segments transmitted in the next two RTTs are acknowledged, the congestion window size (in MSS) during the third RTT will be ______.",
+  "exp": "A timeout sets ssthresh to 6 and cwnd to 1. Slow start doubles each RTT: 1, then 2, then **4** in the third RTT.",
+  "answer": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "2024set2-q55",
+  "year": "2024 Set 2",
+  "qno": 55,
+  "subject": "Computer Networks",
+  "type": "NAT",
+  "marks": 2,
+  "q": "An Ethernet segment has a transmission speed of $10^8$ bits/sec and a maximum segment length of 500 meters. If the signal propagates at $2 \\times 10^8$ m/s, the minimum frame size (in bits) required for collision detection is ______.",
+  "exp": "The frame must last at least one round trip: $2 \\times \\frac{500}{2\\times10^8} \\times 10^8 = 500$ bits.",
+  "answer": [
+   500,
+   500
+  ]
+ },
+ {
+  "id": "2024set2-q56",
+  "year": "2024 Set 2",
+  "qno": 56,
+  "subject": "Databases",
+  "type": "NAT",
+  "marks": 2,
+  "q": "A functional dependency X → Y is *useful* iff X is not empty, Y is not empty, and X ∩ Y is empty. For a relation with 4 attributes, the total number of possible useful functional dependencies is ______.",
+  "exp": "Each attribute goes to X, Y or neither: $3^4 = 81$. Subtract the cases with X empty ($2^4$) or Y empty ($2^4$), and add back the one where both are empty: 81 − 32 + 1 = **50**.",
+  "answer": [
+   50,
+   50
+  ]
+ },
+ {
+  "id": "2024set2-q57",
+  "year": "2024 Set 2",
+  "qno": 57,
+  "subject": "Computer Organization",
+  "type": "NAT",
+  "marks": 2,
+  "q": "A processor with 16 general purpose registers uses a 32-bit instruction format: an opcode field, an addressing mode field, two register operand fields and a 16-bit scalar field. If 8 addressing modes are supported, the maximum number of unique opcodes possible for every addressing mode is ______.",
+  "exp": "32 − 16 (scalar) − 2 × 4 (registers) − 3 (mode) = 5 opcode bits: $2^5 = 32$.",
+  "answer": [
+   32,
+   32
+  ]
+ },
+ {
+  "id": "2024set2-q58",
+  "year": "2024 Set 2",
+  "qno": 58,
+  "subject": "Computer Organization",
+  "type": "NAT",
+  "marks": 2,
+  "q": "A non-pipelined unit at 2 GHz takes on average 6 cycles per instruction of program P. It is redesigned as a 5-stage pipeline at 2 GHz with an ideal throughput of 1 instruction per cycle. In P, 20% of instructions incur a 2-cycle stall due to data hazards and 20% incur a 3-cycle stall due to control hazards. The speedup (one decimal place) of the pipelined design is ______.",
+  "exp": "Pipelined CPI = 1 + 0.2 × 2 + 0.2 × 3 = 2. At the same clock, the speedup is 6 / 2 = **3.0**.",
+  "answer": [
+   2.9,
+   3.1
+  ]
+ },
+ {
+  "id": "2024set2-q61",
+  "year": "2024 Set 2",
+  "qno": 61,
+  "subject": "Computer Organization",
+  "type": "NAT",
+  "marks": 2,
+  "q": "A processor uses a 32-bit instruction format and byte-addressable memory. Its ISA has 150 instructions, equally divided into R-type (OPCODE, UNUSED, DST, SRC1, SRC2) and I-type (OPCODE, DST, SRC, Immediate). In the OPCODE, 1 bit distinguishes I-type from R-type and the rest indicate the operation. There are 50 registers, and all register fields are the same size. Let X be the UNUSED field width, Y the OPCODE width and Z the immediate width. The value of X + 2Y + Z is ______.",
+  "exp": "- 75 operations per type need 7 bits, plus the type bit: Y = 8.\n- Registers need 6 bits each.\n- R-type: 8 + X + 18 = 32, so X = 6.\n- I-type: 8 + 12 + Z = 32, so Z = 12.\n\n6 + 16 + 12 = **34**.",
+  "answer": [
+   34,
+   34
+  ]
+ },
+ {
+  "id": "2024set2-q62",
+  "year": "2024 Set 2",
+  "qno": 62,
+  "subject": "Theory of Computation",
+  "type": "NAT",
+  "marks": 2,
+  "q": "Let $L_1$ be the language of the regular expression $b^*ab^*(ab^*ab^*)^*$ and $L_2 = \\{w \\in (a+b)^* \\mid |w| \\le 4\\}$. The number of strings in $L_2$ which are also in $L_1$ is ______.",
+  "exp": "$L_1$ is exactly the strings with an odd number of a's. Of the $2^k$ strings of each length k ≥ 1, half qualify: 1 + 2 + 4 + 8 = **15** for lengths 1–4.",
+  "answer": [
+   15,
+   15
+  ]
+ },
+ {
+  "id": "2024set2-q63",
+  "year": "2024 Set 2",
+  "qno": 63,
+  "subject": "Discrete Mathematics",
+  "type": "NAT",
+  "marks": 2,
+  "q": "Let $Z_n$ be the integers {0, …, n − 1} under addition mod n. The number of elements in $Z_2 \\times Z_3 \\times Z_4$ that are their own inverses is ______.",
+  "exp": "Self-inverse means $2x = 0$ in each coordinate. $Z_2$ has 2 such elements (0, 1), $Z_3$ has 1 (0) and $Z_4$ has 2 (0, 2): 2 × 1 × 2 = **4**.",
+  "answer": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "2024set2-q64",
+  "year": "2024 Set 2",
+  "qno": 64,
+  "subject": "Operating Systems",
+  "type": "NAT",
+  "marks": 2,
+  "q": "A 32-bit system has 4 KB pages and 4-byte page table entries, with a 2-level page table (outer page directory plus inner page tables). The outer directory page is allocated at process creation, and an inner page is allocated only if it holds at least one valid entry. A process accesses 2000 unique pages, none swapped out. Let X be the minimum and Y the maximum total number of page-table pages across both levels. X + Y is ______.",
+  "exp": "An inner page holds 1024 entries, and the outer directory has 1024 slots.\n- **Minimum:** pack the 2000 pages into 2 inner pages, plus the directory: X = 3.\n- **Maximum:** spread them over all 1024 inner pages, plus the directory: Y = 1025.\n\nX + Y = **1028**.",
+  "answer": [
+   1028,
+   1028
+  ]
+ },
+ {
+  "id": "2024set2-q65",
+  "year": "2024 Set 2",
+  "qno": 65,
+  "subject": "Compiler Design",
+  "type": "NAT",
+  "marks": 2,
+  "q": "The augmented grammar below is parsed with an SLR parser; terminals are {a, b, c, d, #, @}.\n$S' \\to S$\n$S \\to SS \\mid Aa \\mid bAc \\mid Bc \\mid bBa$\n$A \\to d\\#$\n$B \\to @$\nLet $I_0$ = CLOSURE({S′ → •S}). The number of items in GOTO($I_0$, S) is ______.",
+  "exp": "The kernel is $S' \\to S\\bullet$ and $S \\to S\\bullet S$. Closing over the second adds all 5 S-productions, plus $A \\to \\bullet d\\#$ and $B \\to \\bullet @$.\nThat is 2 + 5 + 2 = **9** items.",
+  "answer": [
+   9,
+   9
+  ]
+ },
+ {
+  "id": "2024set1-q1",
+  "year": "2024 Set 1",
+  "qno": 1,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "If '→' denotes increasing order of intensity, then the meaning of the words [dry → arid → parched] is analogous to [diet → fast → ________ ]. Which one of the given options is appropriate to fill the blank?",
+  "exp": "Eating less, then not eating, then going without food to an extreme: diet → fast → **starve**.",
+  "options": [
+   "starve",
+   "reject",
+   "feast",
+   "deny"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set1-q2",
+  "year": "2024 Set 1",
+  "qno": 2,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "If two distinct non-zero real variables x and y are such that $(x + y)$ is proportional to $(x - y)$, then the value of $\\frac{x}{y}$",
+  "exp": "$x + y = k(x - y)$ gives $x(k - 1) = y(k + 1)$, so $\\frac xy = \\frac{k+1}{k-1}$, a constant.",
+  "options": [
+   "depends on xy",
+   "depends only on x and not on y",
+   "depends only on y and not on x",
+   "is a constant"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "2024set1-q3",
+  "year": "2024 Set 1",
+  "qno": 3,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Consider the following sample of numbers: 9, 18, 11, 14, 15, 17, 10, 69, 11, 13. The median of the sample is",
+  "exp": "Sorted: 9, 10, 11, 11, 13, 14, 15, 17, 18, 69. The two middle values are 13 and 14, so the median is **13.5**.",
+  "options": [
+   "13.5",
+   "14",
+   "11",
+   "18.7"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set1-q4",
+  "year": "2024 Set 1",
+  "qno": 4,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "The number of coins of ₹1, ₹5, and ₹10 denominations that a person has are in the ratio 5:3:13. Of the total amount, the percentage of money in ₹5 coins is",
+  "exp": "The money is in the ratio 5 × 1 : 3 × 5 : 13 × 10 = 5 : 15 : 130. ₹5 coins make up 15 / 150 = **10%**.",
+  "options": [
+   "21%",
+   "$14\\frac27\\%$",
+   "10%",
+   "30%"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2024set1-q5",
+  "year": "2024 Set 1",
+  "qno": 5,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "For positive non-zero real variables p and q, if $\\log(p^2 + q^2) = \\log p + \\log q + 2\\log 3$, then the value of $\\frac{p^4 + q^4}{p^2q^2}$ is",
+  "exp": "$p^2 + q^2 = 9pq$. Then $\\frac{p^4 + q^4}{p^2q^2} = \\frac{(p^2+q^2)^2}{p^2q^2} - 2 = 81 - 2 = 79$.",
+  "options": [
+   "79",
+   "81",
+   "9",
+   "83"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set1-q6",
+  "year": "2024 Set 1",
+  "qno": 6,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "Select the best match for the blanks (i)–(iv):\n\n\"Steve was advised to keep his head ___(i)___ before heading ___(ii)___ to bat; for, while he had a head ___(iii)___ batting, he could only do so with a cool head ___(iv)___ his shoulders.\"",
+  "exp": "*Keep his head down* (stay focused), *heading out* to bat, *a head for* batting (a talent), and *a cool head on his shoulders*.",
+  "options": [
+   "(i) down (ii) down (iii) on (iv) for",
+   "(i) on (ii) down (iii) for (iv) on",
+   "(i) down (ii) out (iii) for (iv) on",
+   "(i) on (ii) out (iii) on (iv) for"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2024set1-q7",
+  "year": "2024 Set 1",
+  "qno": 7,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "A rectangular paper sheet of dimensions 54 cm × 4 cm is taken. The two longer edges of the sheet are joined together to create a cylindrical tube. A cube whose surface area is equal to the area of the sheet is also taken. Then, the ratio of the volume of the cylindrical tube to the volume of the cube is",
+  "exp": "- **Tube:** joining the long edges makes the circumference 4 and the height 54. So $r = \\frac2\\pi$ and $V = \\pi \\cdot \\frac{4}{\\pi^2} \\cdot 54 = \\frac{216}{\\pi}$.\n- **Cube:** surface area 216 gives side 6, so $V = 216$.\n\nRatio $= \\frac1\\pi$.",
+  "options": [
+   "1/π",
+   "2/π",
+   "3/π",
+   "4/π"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set1-q8",
+  "year": "2024 Set 1",
+  "qno": 8,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "A typical 2,000 kcal diet gets its energy as: carbohydrates 35%, proteins 20%, unsaturated fat 20%, saturated fat 20% and trans fat 5%. Energy densities (kcal/g): carbohydrates 4, proteins 4, and all three fats 9. The total fat (all three types), in grams, this person consumes is",
+  "exp": "Fat gives 20 + 20 + 5 = 45% of 2000 = 900 kcal. At 9 kcal/g that is **100 g**.",
+  "options": [
+   "44.4",
+   "77.8",
+   "100",
+   "3,600"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2024set1-q9",
+  "year": "2024 Set 1",
+  "qno": 9,
+  "subject": "General Aptitude",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "A rectangular paper of 20 cm × 8 cm is folded 3 times. Each fold is made along the line of symmetry which is perpendicular to its long edge. The perimeter of the final folded sheet (in cm) is",
+  "exp": "Each fold halves the current long side: 20×8 → 10×8 → 8×5 → 5×4. The perimeter is 2(5 + 4) = **18** cm.",
+  "options": [
+   "18",
+   "24",
+   "20",
+   "21"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set1-q11",
+  "year": "2024 Set 1",
+  "qno": 11,
+  "subject": "Engineering Mathematics",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Let $f: \\mathbb{R} \\to \\mathbb{R}$ be $f(x) = \\max\\{x, x^3\\}$. The set of all points where f(x) is NOT differentiable is",
+  "exp": "$x$ and $x^3$ cross at $-1$, 0 and 1. At each crossing the max switches between functions with different slopes, which creates a corner.",
+  "options": [
+   "$\\{-1, 1, 2\\}$",
+   "$\\{-2, -1, 1\\}$",
+   "$\\{0, 1\\}$",
+   "$\\{-1, 0, 1\\}$"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "2024set1-q12",
+  "year": "2024 Set 1",
+  "qno": 12,
+  "subject": "Engineering Mathematics",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "The product of all eigenvalues of the matrix $\\begin{pmatrix}1&2&3\\\\4&5&6\\\\7&8&9\\end{pmatrix}$ is",
+  "exp": "The product of the eigenvalues is the determinant. Row 3 − row 2 = row 2 − row 1, so the rows are dependent and det = **0**.",
+  "options": [
+   "−1",
+   "0",
+   "1",
+   "2"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2024set1-q13",
+  "year": "2024 Set 1",
+  "qno": 13,
+  "subject": "Digital Logic",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "A system uses 5 bits for signed integers in 2's complement. Two integers are A = 01010 and B = 11010. Which operation will result in either an arithmetic overflow or underflow?",
+  "exp": "A = 10 and B = −6, and the range is −16 to 15. A − B = 16 is out of range. The others give 4, −16 and −12, which all fit.",
+  "options": [
+   "A + B",
+   "A − B",
+   "B − A",
+   "2 ∗ B"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2024set1-q14",
+  "year": "2024 Set 1",
+  "qno": 14,
+  "subject": "Engineering Mathematics",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "A permutation is sampled uniformly at random from all permutations of $\\{1, 2, \\dots, n\\}$, $n \\ge 4$. Let X be the event that 1 occurs before 2, and Y the event that 3 occurs before 4. Which one is TRUE?",
+  "exp": "The relative order of {1, 2} and of {3, 4} are unrelated. $P(X) = P(Y) = \\frac12$ and $P(X \\cap Y) = \\frac14$, so they are independent.",
+  "options": [
+   "The events X and Y are mutually exclusive",
+   "The events X and Y are independent",
+   "Either event X or Y must occur",
+   "Event X is more likely than event Y"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2024set1-q15",
+  "year": "2024 Set 1",
+  "qno": 15,
+  "subject": "Computer Organization",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Which one of the following statements is FALSE?",
+  "exp": "With programmed I/O the CPU busy-waits on the device, which wastes cycles. Interrupt-driven I/O frees the CPU to do other work, so (C) is false.",
+  "options": [
+   "In the cycle stealing mode of DMA, one word of data is transferred between an I/O device and main memory in a stolen cycle",
+   "For bulk data transfer, the burst mode of DMA has a higher throughput than the cycle stealing mode",
+   "Programmed I/O mechanism has a better CPU utilization than the interrupt driven I/O mechanism",
+   "The CPU can start executing an interrupt service routine faster with vectored interrupts than with non-vectored interrupts"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2024set1-q16",
+  "year": "2024 Set 1",
+  "qno": 16,
+  "subject": "Computer Networks",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "A browser opens a single TCP connection to fetch a webpage (an index page with embedded images), with all caches empty. Order these outgoing packets: (i) HTTP GET for the index page, (ii) DNS request for the server's name, (iii) HTTP GET for an image object, (iv) TCP SYN to the web server.",
+  "exp": "Resolve the name, open the connection, fetch the index page, then fetch the images it references.",
+  "options": [
+   "(iv), (ii), (iii), (i)",
+   "(ii), (iv), (iii), (i)",
+   "(ii), (iv), (i), (iii)",
+   "(iv), (ii), (i), (iii)"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2024set1-q17",
+  "year": "2024 Set 1",
+  "qno": 17,
+  "subject": "Algorithms",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Given an integer array of size N, an algorithm checks whether it is sorted (ascending or descending) by making a single pass and comparing each element only with its adjacent elements. The worst-case time complexity of this algorithm is",
+  "exp": "In the worst case (a sorted array) it must check all N − 1 adjacent pairs, so it is Θ(N).",
+  "options": [
+   "both O(N) and Ω(N)",
+   "O(N) but not Ω(N)",
+   "Ω(N) but not O(N)",
+   "neither O(N) nor Ω(N)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set1-q18",
+  "year": "2024 Set 1",
+  "qno": 18,
+  "subject": "Programming & DS",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Consider the following C program:\n```c\n#include <stdio.h>\nint main(){\n    int a = 6;\n    int b = 0;\n    while(a < 10) {\n        a = a / 12 + 1;\n        a += b;\n    }\n    printf(\"%d\", a);\n    return 0;\n}\n```\nWhich one of the following statements is CORRECT?",
+  "exp": "a becomes 6/12 + 1 = 1, and after that 1/12 + 1 = 1 forever. a never reaches 10.",
+  "options": [
+   "The program prints 9 as output",
+   "The program prints 10 as output",
+   "The program gets stuck in an infinite loop",
+   "The program prints 6 as output"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2024set1-q19",
+  "year": "2024 Set 1",
+  "qno": 19,
+  "subject": "Programming & DS",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "Consider the following C program:\n```c\n#include <stdio.h>\nvoid fX();\nint main(){\n    fX();\n    return 0;\n}\nvoid fX(){\n    char a;\n    if((a=getchar()) != '\\n')\n        fX();\n    if(a != '\\n')\n        putchar(a);\n}\n```\nThe input is 1234 followed by a newline. Which statement is CORRECT?",
+  "exp": "Each call reads one character and recurses before printing it. The prints happen as the calls return, in reverse order: **4321**.",
+  "options": [
+   "The program will not terminate",
+   "The program will terminate with no output",
+   "The program will terminate with 4321 as output",
+   "The program will terminate with 1234 as output"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "2024set1-q21",
+  "year": "2024 Set 1",
+  "qno": 21,
+  "subject": "Databases",
+  "type": "MCQ",
+  "marks": 1,
+  "q": "In a B+ tree, the requirement of at least half-full (50%) node occupancy is relaxed for which one of the following cases?",
+  "exp": "The root may hold as few as one key (two children). Every other node must be at least half full.",
+  "options": [
+   "Only the root node",
+   "All leaf nodes",
+   "All internal nodes",
+   "Only the leftmost leaf node"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set1-q22",
+  "year": "2024 Set 1",
+  "qno": 22,
+  "subject": "Databases",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Which of the following statements about a relation R in first normal form (1NF) is/are TRUE?",
+  "exp": "1NF only requires atomic values. So composite (and multivalued) attributes are not allowed, but composite keys, foreign keys and several candidate keys are all fine.",
+  "options": [
+   "R can have a multi-attribute key",
+   "R cannot have a foreign key",
+   "R cannot have a composite attribute",
+   "R cannot have more than one candidate key"
+  ],
+  "answer": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "2024set1-q23",
+  "year": "2024 Set 1",
+  "qno": 23,
+  "subject": "Theory of Computation",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Let $L_1, L_2$ be two regular languages and $L_3$ a language which is not regular. Which of the following statements is/are always TRUE?",
+  "exp": "- **(A)** $L_1 \\cap \\overline{L_2} = \\phi$ only gives $L_1 \\subseteq L_2$, not equality.\n- **(B)** fails with $L_1 = \\Sigma^*$.\n- **(C)** is true: if $\\overline{L_3}$ were regular, then $L_3$ would be too.\n- **(D)** is true: regular languages are closed under complement and union.",
+  "options": [
+   "$L_1 = L_2$ if and only if $L_1 \\cap \\overline{L_2} = \\phi$",
+   "$L_1 \\cup L_3$ is not regular",
+   "$\\overline{L_3}$ is not regular",
+   "$\\overline{L_1} \\cup \\overline{L_2}$ is regular"
+  ],
+  "answer": [
+   2,
+   3
+  ]
+ },
+ {
+  "id": "2024set1-q24",
+  "year": "2024 Set 1",
+  "qno": 24,
+  "subject": "Operating Systems",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Which of the following statements about threads is/are TRUE?",
+  "exp": "Threads share one address space, so one thread can overwrite another's data. User-level threads exist, file descriptors are shared, and each thread has its own stack.",
+  "options": [
+   "Threads can only be implemented in kernel space",
+   "Each thread has its own file descriptor table for open files",
+   "All the threads belonging to a process share a common stack",
+   "Threads belonging to a process are by default not protected from each other"
+  ],
+  "answer": [
+   3
+  ]
+ },
+ {
+  "id": "2024set1-q25",
+  "year": "2024 Set 1",
+  "qno": 25,
+  "subject": "Operating Systems",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Which of the following process state transitions is/are NOT possible?",
+  "exp": "A waiting process must go to ready first. A ready process isn't running, so it can't start waiting for I/O.",
+  "options": [
+   "Running to Ready",
+   "Waiting to Running",
+   "Ready to Waiting",
+   "Running to Terminated"
+  ],
+  "answer": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "2024set1-q26",
+  "year": "2024 Set 1",
+  "qno": 26,
+  "subject": "Compiler Design",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Which of the following is/are Bottom-Up Parser(s)?",
+  "exp": "Shift-reduce and LR parsers build the tree from the leaves up. Predictive and LL(1) parsers are top-down.",
+  "options": [
+   "Shift-reduce Parser",
+   "Predictive Parser",
+   "LL(1) Parser",
+   "LR Parser"
+  ],
+  "answer": [
+   0,
+   3
+  ]
+ },
+ {
+  "id": "2024set1-q27",
+  "year": "2024 Set 1",
+  "qno": 27,
+  "subject": "Engineering Mathematics",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Let A and B be events with $P(A) = 0.3$, $P(B) = 0.5$ and $P(A \\cap B) = 0.1$. Which of the following is/are TRUE?",
+  "exp": "- $P(A)P(B) = 0.15 \\ne 0.1$, so A and B are not independent.\n- $P(A \\cup B) = 0.3 + 0.5 - 0.1 = 0.7$.\n- $P(A \\cap B^c) = 0.3 - 0.1 = 0.2$.\n- $P(A^c \\cap B^c) = 1 - 0.7 = 0.3$.",
+  "options": [
+   "The two events A and B are independent",
+   "$P(A \\cup B) = 0.7$",
+   "$P(A \\cap B^c) = 0.2$",
+   "$P(A^c \\cap B^c) = 0.4$"
+  ],
+  "answer": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "2024set1-q28",
+  "year": "2024 Set 1",
+  "qno": 28,
+  "subject": "Digital Logic",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "In a circuit, signal X goes directly into one input of an AND gate, and through a NOT gate into the other input; the AND output is Y. Gates may have propagation delays; wires have none. Which statements are CORRECT?",
+  "exp": "Ideally $Y = X \\cdot \\overline X = 0$. When X rises, the NOT output still shows the old 1 for a moment, so both AND inputs are 1 and Y glitches high briefly.",
+  "options": [
+   "With no propagation delays, the output Y is always logic Zero",
+   "With no propagation delays, the output Y is always logic One",
+   "With propagation delays, the output Y can have a transient logic One after X transitions from logic Zero to logic One",
+   "With propagation delays, the output Y can have a transient logic Zero after X transitions from logic One to logic Zero"
+  ],
+  "answer": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "2024set1-q29",
+  "year": "2024 Set 1",
+  "qno": 29,
+  "subject": "Computer Networks",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "TCP client P establishes a connection to TCP server Q. Let $N_P$ be the sequence number in the SYN from P, and $N_Q$ the acknowledgement number in the SYN-ACK from Q. Which statements are CORRECT?",
+  "exp": "The initial sequence number is random. A SYN uses up one sequence number, so the ACK is ISN + 1.",
+  "options": [
+   "The sequence number $N_P$ is chosen randomly by P",
+   "The sequence number $N_P$ is always 0 for a new connection",
+   "The acknowledgement number $N_Q$ is equal to $N_P$",
+   "The acknowledgement number $N_Q$ is equal to $N_P + 1$"
+  ],
+  "answer": [
+   0,
+   3
+  ]
+ },
+ {
+  "id": "2024set1-q30",
+  "year": "2024 Set 1",
+  "qno": 30,
+  "subject": "Computer Organization",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Consider a 5-stage pipeline (IF, ID, EX, MEM, WB). Which statements about forwarding are CORRECT?",
+  "exp": "Forwarding sends a result straight to a later instruction that needs it. It can't remove every stall (a load followed by a dependent instruction still stalls), and it needs extra multiplexers and wiring.",
+  "options": [
+   "In a pipelined execution, forwarding means the result from a source stage of an earlier instruction is passed on to the destination stage of a later instruction",
+   "In forwarding, data from the output of the MEM stage can be passed on to the input of the EX stage of the next instruction",
+   "Forwarding cannot prevent all pipeline stalls",
+   "Forwarding does not require any extra hardware to retrieve the data from the pipeline stages"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "2024set1-q31",
+  "year": "2024 Set 1",
+  "qno": 31,
+  "subject": "Computer Networks",
+  "type": "MSQ",
+  "marks": 1,
+  "q": "Which of the following fields is/are modified in the IP header of a packet going out of a NAT device from an internal network to an external network?",
+  "exp": "NAT replaces the private source IP with its public IP, so the header checksum must be recomputed. The destination and length stay the same.",
+  "options": [
+   "Source IP",
+   "Destination IP",
+   "Header Checksum",
+   "Total Length"
+  ],
+  "answer": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "2024set1-q32",
+  "year": "2024 Set 1",
+  "qno": 32,
+  "subject": "Discrete Mathematics",
+  "type": "NAT",
+  "marks": 1,
+  "q": "Let A and B be non-empty finite sets such that there exist one-to-one and onto functions (i) from A to B and (ii) from $A \\times A$ to $A \\cup B$. The number of possible values of |A| is ______.",
+  "exp": "Let $|A| = |B| = n$. Then $n^2 = |A \\cup B| \\le 2n$, so $n \\le 2$.\n- n = 1 works with A = B.\n- n = 2 works with A and B disjoint (4 elements in the union).\n\nSo **2** values.",
+  "answer": [
+   2,
+   2
+  ]
+ },
+ {
+  "id": "2024set1-q33",
+  "year": "2024 Set 1",
+  "qno": 33,
+  "subject": "Programming & DS",
+  "type": "NAT",
+  "marks": 1,
+  "q": "Operator precedence and associativity:\n\n| Operator | Precedence | Associativity |\n|---|---|---|\n| + | Highest | Left |\n| − | High | Right |\n| ∗ | Medium | Right |\n| / | Low | Right |\n\nThe value of the expression 3 + 1 + 5 ∗ 2 / 7 + 2 − 4 − 7 − 6 / 2 is ______.",
+  "exp": "- **+ first:** 9 ∗ 2 / 9 − 4 − 7 − 6 / 2\n- **− (right-assoc.):** 9 − (4 − (7 − 6)) = 6, giving 9 ∗ 2 / 6 / 2\n- **∗:** 18 / 6 / 2\n- **/ (right-assoc.):** 18 / (6 / 2) = **6**",
+  "answer": [
+   6,
+   6
+  ]
+ },
+ {
+  "id": "2024set1-q34",
+  "year": "2024 Set 1",
+  "qno": 34,
+  "subject": "Discrete Mathematics",
+  "type": "NAT",
+  "marks": 1,
+  "q": "The number of spanning trees in a complete graph of 4 vertices labelled A, B, C, and D is ______.",
+  "exp": "By Cayley's formula, $n^{n-2} = 4^2 = 16$.",
+  "answer": [
+   16,
+   16
+  ]
+ },
+ {
+  "id": "2024set1-q35",
+  "year": "2024 Set 1",
+  "qno": 35,
+  "subject": "Databases",
+  "type": "NAT",
+  "marks": 1,
+  "q": "Consider R(A, B) = {(10, 20), (20, 30), (30, 40), (30, 50), (50, 95)} and S(A, C) = {(10, 90), (30, 45), (40, 80)}. The number of tuples in $\\sigma_{B<C}(R \\bowtie_{R.A = S.A} S)$ is ______.",
+  "exp": "The join gives (10, 20, 90), (30, 40, 45) and (30, 50, 45). B < C holds for the first two only: **2**.",
+  "answer": [
+   2,
+   2
+  ]
+ },
+ {
+  "id": "2024set1-q36",
+  "year": "2024 Set 1",
+  "qno": 36,
+  "subject": "Computer Networks",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "On a path P—Q—R, node P sends a file of $10^6$ bytes to R in chunks of $10^3$ bytes, back to back. Each link has bandwidth $10^6$ bits/sec and negligible propagation latency. Router Q forwards each packet immediately and can receive and transmit simultaneously. If P starts at t = 0, at what time (in seconds, 3 decimals) does R receive all the chunks?",
+  "exp": "Each chunk takes 8 ms on a link. P finishes sending 1000 chunks at 8.000 s, and the last chunk then needs one more 8 ms hop to R: **8.008 s**.",
+  "options": [
+   "8.000",
+   "8.008",
+   "15.992",
+   "16.000"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "2024set1-q37",
+  "year": "2024 Set 1",
+  "qno": 37,
+  "subject": "Compiler Design",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "Consider the syntax-directed definition:\n$S \\to DHTU$ { S.val = D.val + H.val + T.val + U.val }\n$D \\to \\text{\"M\"}D_1$ { D.val = 5 + D₁.val };  $D \\to \\epsilon$ { D.val = −5 }\n$H \\to \\text{\"L\"}H_1$ { H.val = 5 ∗ 10 + H₁.val };  $H \\to \\epsilon$ { H.val = −10 }\n$T \\to \\text{\"C\"}T_1$ { T.val = 5 ∗ 100 + T₁.val };  $T \\to \\epsilon$ { T.val = −5 }\n$U \\to \\text{\"K\"}$ { U.val = 5 }\nGiven \"MMLK\" as the input, what is S.val?",
+  "exp": "D(\"MM\") = 5 + 5 − 5 = 5. H(\"L\") = 50 − 10 = 40. T(ε) = −5. U = 5. Total 5 + 40 − 5 + 5 = **45**.",
+  "options": [
+   "45",
+   "50",
+   "55",
+   "65"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set1-q38",
+  "year": "2024 Set 1",
+  "qno": 38,
+  "subject": "Compiler Design",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "Grammar G with start symbol S has three incomplete productions (1), (2), (3):\n$S \\to daT \\mid (1)$\n$T \\to aS \\mid bT \\mid (2)$\n$R \\to (3) \\mid \\epsilon$\nTerminals are {a, b, c, d, f}. FIRST(S) = {c, d, f}, FIRST(T) = {a, b, ε}, FIRST(R) = {c, ε}; FOLLOW(S) = FOLLOW(T) = {c, f, ＄}, FOLLOW(R) = {f}. Which option correctly fills in the productions?",
+  "exp": "- ε ∈ FIRST(T) needs $T \\to \\epsilon$.\n- FIRST(S) containing c and f needs $S \\to Rf$.\n- FOLLOW(R) = {f} and FOLLOW(T) containing c and f fit $R \\to cTR$, since T is then followed by R (giving c) or by f.",
+  "options": [
+   "(1) $S \\to Rf$ (2) $T \\to \\epsilon$ (3) $R \\to cTR$",
+   "(1) $S \\to fR$ (2) $T \\to \\epsilon$ (3) $R \\to cTR$",
+   "(1) $S \\to fR$ (2) $T \\to cT$ (3) $R \\to cR$",
+   "(1) $S \\to Rf$ (2) $T \\to cT$ (3) $R \\to cR$"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set1-q39",
+  "year": "2024 Set 1",
+  "qno": 39,
+  "subject": "Compiler Design",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "Consider the following pseudo-code.\n```\nL1:  t1 = -1\nL2:  t2 = 0\nL3:  t3 = 0\nL4:  t4 = 4 * t3\nL5:  t5 = 4 * t2\nL6:  t6 = t5 * M\nL7:  t7 = t4 + t6\nL8:  t8 = a[t7]\nL9:  if t8 <= max goto L11\nL10: t1 = t8\nL11: t3 = t3 + 1\nL12: if t3 < M goto L4\nL13: t2 = t2 + 1\nL14: if t2 < N goto L3\nL15: max = t1\n```\nWhich option correctly gives the number of basic blocks and the number of instructions in the largest basic block?",
+  "exp": "Leaders are L1, the jump targets (L3, L4, L11) and the instructions right after jumps (L10, L13, L15): 7 blocks. The largest is L4–L9, with **6** instructions.",
+  "options": [
+   "6 and 6",
+   "6 and 7",
+   "7 and 7",
+   "7 and 6"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "2024set1-q40",
+  "year": "2024 Set 1",
+  "qno": 40,
+  "subject": "Operating Systems",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "Two threads update shared variables a and b, initially a = b = 1. Each statement runs atomically, but context switches can happen between statements.\n```\nT1:  a = a + 1;      T2:  b = 2 * b;\n     b = b + 1;           a = 2 * a;\n```\nWhich option lists all possible combinations of (a, b) after both finish?",
+  "exp": "- T1 then T2 gives (4, 4).\n- T2 then T1 gives (3, 3).\n- Any interleaving where T1's add to a happens before T2's doubling of a, and T2's doubling of b happens before T1's add to b, gives (4, 3).\n\n(3, 4) would need each thread's second statement to run before the other's first, which is impossible.",
+  "options": [
+   "(a = 4, b = 4); (a = 3, b = 3); (a = 4, b = 3)",
+   "(a = 3, b = 4); (a = 4, b = 3); (a = 3, b = 3)",
+   "(a = 4, b = 4); (a = 4, b = 3); (a = 3, b = 4)",
+   "(a = 2, b = 2); (a = 2, b = 3); (a = 3, b = 4)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set1-q41",
+  "year": "2024 Set 1",
+  "qno": 41,
+  "subject": "Programming & DS",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "An array [82, 101, 90, 11, 111, 75, 33, 131, 44, 93] is heapified (into a max-heap). Which option represents the first three elements in the heapified array?",
+  "exp": "Bottom-up heapify (sift down from the last internal node to the root) gives 131, 111, 90, … at the top.",
+  "options": [
+   "82, 90, 101",
+   "82, 11, 93",
+   "131, 11, 93",
+   "131, 111, 90"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "2024set1-q42",
+  "year": "2024 Set 1",
+  "qno": 42,
+  "subject": "Algorithms",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "Consider $T(n) = \\sqrt n\\,T(\\sqrt n) + n$ for $n > 1$, and $T(1) = 1$. Which option is CORRECT?",
+  "exp": "Divide by n: $\\frac{T(n)}{n} = \\frac{T(\\sqrt n)}{\\sqrt n} + 1$. Square-rooting $\\log\\log n$ times gets to a constant, so $T(n) = \\Theta(n\\log\\log n)$.",
+  "options": [
+   "$T(n) = \\Theta(n\\log\\log n)$",
+   "$T(n) = \\Theta(n\\log n)$",
+   "$T(n) = \\Theta(n^2\\log n)$",
+   "$T(n) = \\Theta(n^2\\log\\log n)$"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set1-q43",
+  "year": "2024 Set 1",
+  "qno": 43,
+  "subject": "Programming & DS",
+  "type": "MCQ",
+  "marks": 2,
+  "q": "Consider a binary min-heap containing 105 distinct elements. Let k be the index (in the underlying array) of the maximum element stored in the heap. The number of possible values of k is",
+  "exp": "The maximum of a min-heap must be at a leaf, and any leaf is possible. 105 nodes have 105 − ⌊105/2⌋ = **53** leaves.",
+  "options": [
+   "53",
+   "52",
+   "27",
+   "1"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "2024set1-q44",
+  "year": "2024 Set 1",
+  "qno": 44,
+  "subject": "Databases",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "The symbol → indicates functional dependency. Which of the following options is/are TRUE?",
+  "exp": "B is decomposition, C is pseudo-transitivity and D is transitivity. A is false: you can't drop part of the left-hand side.",
+  "options": [
+   "(X, Y) → (Z, W) implies X → (Z, W)",
+   "(X, Y) → (Z, W) implies (X, Y) → Z",
+   "((X, Y) → Z and W → Y) implies (X, W) → Z",
+   "(X → Y and Y → Z) implies X → Z"
+  ],
+  "answer": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "2024set1-q45",
+  "year": "2024 Set 1",
+  "qno": 45,
+  "subject": "Algorithms",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "Let G be a directed graph and T a DFS spanning tree of G rooted at v. Suppose T is also a BFS tree of G rooted at v. Which statements are TRUE for every such G and T?",
+  "exp": "A forward edge u → w (w at least 2 levels below u) would let BFS reach w at depth(u) + 1, so T couldn't be a BFS tree. Back edges are always possible (e.g. an edge back to the root).",
+  "options": [
+   "There are no back-edges in G with respect to the tree T",
+   "There are no cross-edges in G with respect to the tree T",
+   "There are no forward-edges in G with respect to the tree T",
+   "The only edges in G are the edges in T"
+  ],
+  "answer": [
+   2
+  ]
+ },
+ {
+  "id": "2024set1-q46",
+  "year": "2024 Set 1",
+  "qno": 46,
+  "subject": "Databases",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "Consider the schedule $S: r_1(z); w_1(z); r_2(x); r_3(y); w_3(y); r_2(y); w_2(x); w_2(y)$. Which of the following serial schedules is/are conflict equivalent to S?",
+  "exp": "The only conflicts are on y: $w_3(y)$ before $r_2(y)$ and $w_2(y)$, so $T_3 \\to T_2$. T1 conflicts with no one, so it can go anywhere.",
+  "options": [
+   "$T_1T_2T_3$",
+   "$T_1T_3T_2$",
+   "$T_3T_2T_1$",
+   "$T_3T_1T_2$"
+  ],
+  "answer": [
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "2024set1-q47",
+  "year": "2024 Set 1",
+  "qno": 47,
+  "subject": "Digital Logic",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "Consider $F(X, Y, Z) = \\sum(3, 5, 6, 7)$. Which statements are CORRECT?",
+  "exp": "The maxterms are the remaining minterms {0, 1, 2, 4}. F is 1 when at least two inputs are 1 (the majority function), which depends on all three inputs.",
+  "options": [
+   "$F(X, Y, Z) = \\Pi(0, 1, 2, 4)$",
+   "$F(X, Y, Z) = XY + YZ + XZ$",
+   "F(X, Y, Z) is independent of input Y",
+   "F(X, Y, Z) is independent of input X"
+  ],
+  "answer": [
+   0,
+   1
+  ]
+ },
+ {
+  "id": "2024set1-q48",
+  "year": "2024 Set 1",
+  "qno": 48,
+  "subject": "Programming & DS",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "Consider the following C function definition.\n```c\nint f(int x, int y) {\n    for (int i=0; i<y; i++) {\n        x = x + x + y;\n    }\n    return x;\n}\n```\nWhich statements are TRUE?",
+  "exp": "Each step does $x \\to 2x + y$, so after y steps $x = 2^y(x_0 + y) - y$. (20, 10) gives 30710, which is between $2^{10}$ and $2^{20}$. (20, 20) and (10, 20) are about $40 \\cdot 2^{20}$ and $30 \\cdot 2^{20}$.",
+  "options": [
+   "If the inputs are x=20, y=10, then the return value is greater than $2^{20}$",
+   "If the inputs are x=20, y=20, then the return value is greater than $2^{20}$",
+   "If the inputs are x=20, y=10, then the return value is less than $2^{10}$",
+   "If the inputs are x=10, y=20, then the return value is greater than $2^{20}$"
+  ],
+  "answer": [
+   1,
+   3
+  ]
+ },
+ {
+  "id": "2024set1-q49",
+  "year": "2024 Set 1",
+  "qno": 49,
+  "subject": "Engineering Mathematics",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "Let A be any $n \\times m$ matrix with $m > n$. Which statements are TRUE about the system $Ax = 0$?",
+  "exp": "The rank is at most n, so the null space has dimension $m - \\text{rank} \\ge m - n$. That makes A true. B needs the dimension to be exactly $m - n$, which fails if the rank is less than n.",
+  "options": [
+   "There exist at least $m - n$ linearly independent solutions to this system",
+   "There exist $m - n$ linearly independent vectors such that every solution is a linear combination of these vectors",
+   "There exists a non-zero solution in which at least $m - n$ variables are 0",
+   "There exists a solution in which at least n variables are non-zero"
+  ],
+  "answer": [
+   0
+  ]
+ },
+ {
+  "id": "2024set1-q51",
+  "year": "2024 Set 1",
+  "qno": 51,
+  "subject": "Discrete Mathematics",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "Let G be any graph with n vertices and chromatic number k. Which statements are always TRUE?",
+  "exp": "Some colour class has at least n/k vertices, and a colour class is an independent set. In an optimal colouring every pair of colours must share an edge, otherwise they could be merged, which gives at least k(k − 1)/2 edges. A fails for odd cycles: C₅ needs 3 colours but has no triangle.",
+  "options": [
+   "G contains a complete subgraph with k vertices",
+   "G contains an independent set of size at least n/k",
+   "G contains at least k(k − 1)/2 edges",
+   "G contains a vertex of degree at least k"
+  ],
+  "answer": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "2024set1-q52",
+  "year": "2024 Set 1",
+  "qno": 52,
+  "subject": "Discrete Mathematics",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "Consider the operators ◊ and □ defined by a ◊ b = a + 2b and a □ b = ab, for positive integers. Which statements are TRUE?",
+  "exp": "(a◊b)◊c = a + 2b + 2c but a◊(b◊c) = a + 2b + 4c, so ◊ is not associative. Multiplication is associative, and a(b + 2c) = ab + 2ac = (a□b)◊(a□c), so □ distributes over ◊.",
+  "options": [
+   "Operator ◊ obeys the associative law",
+   "Operator □ obeys the associative law",
+   "Operator ◊ over the operator □ obeys the distributive law",
+   "Operator □ over the operator ◊ obeys the distributive law"
+  ],
+  "answer": [
+   1,
+   3
+  ]
+ },
+ {
+  "id": "2024set1-q53",
+  "year": "2024 Set 1",
+  "qno": 53,
+  "subject": "Computer Organization",
+  "type": "MSQ",
+  "marks": 2,
+  "q": "Consider two set-associative caches using LRU: WBC uses write back and WTC uses write through. Which statements are TRUE?",
+  "exp": "Write-through keeps memory current, so it never needs a write back. In write-back, a write hit sets the dirty bit, and a read miss can evict a dirty block.",
+  "options": [
+   "A read miss in WBC never evicts a dirty block",
+   "A read miss in WTC never triggers a write back operation of a cache block to main memory",
+   "A write hit in WBC can modify the value of the dirty bit of a cache block",
+   "A write miss in WTC always writes the victim cache block to main memory before loading the missed block to the cache"
+  ],
+  "answer": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "2024set1-q54",
+  "year": "2024 Set 1",
+  "qno": 54,
+  "subject": "Operating Systems",
+  "type": "NAT",
+  "marks": 2,
+  "q": "Consider a 512 GB hard disk with 32 storage surfaces. There are 4096 sectors per track and each sector holds 1024 bytes of data. The number of cylinders in the hard disk is ______.",
+  "exp": "One cylinder holds $32 \\times 4096 \\times 1024 = 2^{27}$ bytes. $2^{39}/2^{27} = 2^{12} = 4096$.",
+  "answer": [
+   4096,
+   4096
+  ]
+ },
+ {
+  "id": "2024set1-q55",
+  "year": "2024 Set 1",
+  "qno": 55,
+  "subject": "Computer Organization",
+  "type": "NAT",
+  "marks": 2,
+  "q": "A program's baseline execution time on a single core is 100 ns. Code taking 90% of the time can be fully parallelized. Each additional core adds 10 ns of overhead. All cores run their share of the parallel code for an equal time. The number of cores that minimizes the execution time is ______.",
+  "exp": "With k cores, time $= 10 + \\frac{90}{k} + 10(k - 1)$. k = 2 gives 65, k = 3 gives 60, k = 4 gives 62.5. The minimum is at **3**.",
+  "answer": [
+   3,
+   3
+  ]
+ },
+ {
+  "id": "2024set1-q56",
+  "year": "2024 Set 1",
+  "qno": 56,
+  "subject": "Computer Organization",
+  "type": "NAT",
+  "marks": 2,
+  "q": "A program has 25% load/store instructions. The ideal CPI without memory stalls is 2. The instruction cache miss rate is 2% and the data cache miss rate is 8%, with a miss penalty of 100 cycles. The speedup (to two decimal places) achieved with a perfect cache is ______.",
+  "exp": "Real CPI = 2 + 0.02 × 100 + 0.25 × 0.08 × 100 = 2 + 2 + 2 = 6. Speedup = 6 / 2 = **3.00**.",
+  "answer": [
+   3.0,
+   3.0
+  ]
+ },
+ {
+  "id": "2024set1-q57",
+  "year": "2024 Set 1",
+  "qno": 57,
+  "subject": "Operating Systems",
+  "type": "NAT",
+  "marks": 2,
+  "q": "Consider the following code using fork() and wait(), where all system calls succeed.\n```c\nint x = 3;\nwhile(x > 0) {\n    fork();\n    printf(\"hello\");\n    wait(NULL);\n    x--;\n}\n```\nThe total number of times printf is executed is ______.",
+  "exp": "Every process forks once per iteration, doubling the count, and every process then prints. Iterations with 2, 4 and 8 processes give 2 + 4 + 8 = **14**.",
+  "answer": [
+   14,
+   14
+  ]
+ },
+ {
+  "id": "2024set1-q58",
+  "year": "2024 Set 1",
+  "qno": 58,
+  "subject": "Computer Networks",
+  "type": "NAT",
+  "marks": 2,
+  "q": "A router's forwarding table:\n\n| Prefix | Next hop |\n|---|---|\n| 10.1.1.0/24 | R1 |\n| 10.1.1.128/25 | R2 |\n| 10.1.1.64/26 | R3 |\n| 10.1.1.192/26 | R4 |\n\nIt forwards 20 packets each to hosts 10.1.1.16, 10.1.1.72, 10.1.1.132, 10.1.1.191 and 10.1.1.205. The number of packets forwarded via R2 is ______.",
+  "exp": "Longest prefix match: .16 → R1, .72 → R3, .132 → R2, .191 → R2 (inside .128/25, outside .192/26), .205 → R4. Two hosts × 20 = **40**.",
+  "answer": [
+   40,
+   40
+  ]
+ },
+ {
+  "id": "2024set1-q59",
+  "year": "2024 Set 1",
+  "qno": 59,
+  "subject": "Theory of Computation",
+  "type": "NAT",
+  "marks": 2,
+  "q": "Let G be a context-free grammar in Chomsky Normal Form over {a, b, c} with 10 variables. The string $w = a^{30}b^{30}c^{30}$ is derivable from S. The number of steps (rule applications) in the derivation is ______.",
+  "exp": "In CNF, a string of length n takes $n - 1$ binary rules plus n terminal rules: $2n - 1 = 2(90) - 1 = 179$.",
+  "answer": [
+   179,
+   179
+  ]
+ },
+ {
+  "id": "2024set1-q60",
+  "year": "2024 Set 1",
+  "qno": 60,
+  "subject": "Algorithms",
+  "type": "NAT",
+  "marks": 2,
+  "q": "The DFS forest of an undirected graph G with 100 vertices has 40 edges. The number of connected components in G is ______.",
+  "exp": "A forest with V vertices and E edges has V − E trees, one per component: 100 − 40 = **60**.",
+  "answer": [
+   60,
+   60
+  ]
+ },
+ {
+  "id": "2024set1-q61",
+  "year": "2024 Set 1",
+  "qno": 61,
+  "subject": "Theory of Computation",
+  "type": "NAT",
+  "marks": 2,
+  "q": "Consider $r = 0^* + 1^*$ and $s = 01^* + 10^*$ over {0, 1}. The total number of strings of length at most 5 that are in neither r nor s is ______.",
+  "exp": "There are 63 strings of length 0–5.\n- r has the empty string plus 2 strings of each length 1–5: 11.\n- s has 2 strings of each length 1–5: 10, but the length-1 strings 0 and 1 are already in r.\n\nUnion = 11 + 10 − 2 = 19, so 63 − 19 = **44**.",
+  "answer": [
+   44,
+   44
+  ]
+ },
+ {
+  "id": "2024set1-q62",
+  "year": "2024 Set 1",
+  "qno": 62,
+  "subject": "Operating Systems",
+  "type": "NAT",
+  "marks": 2,
+  "q": "A memory management system uses a page size of 2 KB, and both physical and virtual addresses start from 0. Pages 0, 1, 2 and 3 are stored in page frames 1, 3, 2 and 0, respectively. The physical address (decimal) corresponding to virtual address 2500 is ______.",
+  "exp": "2500 = page 1 (2048–4095), offset 452. Page 1 is in frame 3: 3 × 2048 + 452 = **6596**.",
+  "answer": [
+   6596,
+   6596
+  ]
+ },
+ {
+  "id": "2024set1-q63",
+  "year": "2024 Set 1",
+  "qno": 63,
+  "subject": "Engineering Mathematics",
+  "type": "NAT",
+  "marks": 2,
+  "q": "A bag contains 10 red balls and 15 blue balls. Two balls are drawn randomly without replacement. Given that the first ball drawn is red, the probability (to 3 decimal places) that both balls drawn are red is ______.",
+  "exp": "After one red ball is drawn, 9 red remain out of 24: 9 / 24 = **0.375**.",
+  "answer": [
+   0.37,
+   0.38
+  ]
+ },
+ {
+  "id": "2024set1-q64",
+  "year": "2024 Set 1",
+  "qno": 64,
+  "subject": "Digital Logic",
+  "type": "NAT",
+  "marks": 2,
+  "q": "Three 2-to-1 multiplexers: M1 has inputs X1 (sel 0) and X2 (sel 1) with select A, giving Q1. M2 has inputs X3 and X4 with select B, giving Q2. M3 has inputs Q1 (sel 0) and Q2 (sel 1) with select C, giving output Y. For X1 = 1, X2 = 1, X3 = 0 and X4 = 0, the number of combinations of A, B, C that give Y = 1 is ______.",
+  "exp": "Q1 = 1 whatever A is, and Q2 = 0 whatever B is. So Y = 1 exactly when C = 0, with A and B free: **4** combinations.",
+  "answer": [
+   4,
+   4
+  ]
+ },
+ {
+  "id": "2024set1-q65",
+  "year": "2024 Set 1",
+  "qno": 65,
+  "subject": "Computer Networks",
+  "type": "NAT",
+  "marks": 2,
+  "q": "An IP datagram of 1420 bytes (including a 20-byte header) goes from a sender to a receiver over two links with a router between them. The first link has MTU 542 bytes and the second link has MTU 360 bytes. The number of fragments delivered at the receiver is ______.",
+  "exp": "- **Link 1:** each fragment carries 520 bytes of data (≤ 522 and a multiple of 8), so the 1400 bytes become 520 + 520 + 360.\n- **Link 2:** each fragment carries at most 336 bytes. 520 → 336 + 184, 520 → 336 + 184, and 360 → 336 + 24.\n\nTotal **6** fragments.",
+  "answer": [
+   6,
+   6
+  ]
+ },
+ {
   "id": "2023-q1",
   "year": "2023",
   "qno": 1,
